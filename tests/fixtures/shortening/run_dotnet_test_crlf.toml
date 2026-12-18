@@ -1,0 +1,14 @@
+description = "codeparsec run: dotnet test with CRLF, one failing xUnit test with Expected/Actual"
+tool = "run"
+command = "dotnet test"
+exit_code = 1
+must_keep = [
+  "Failed Shop.Tests.Cart.CartTests.Total_IncludesTax [12 ms]",
+  "Assert.Equal() Failure: Values differ",
+  "Expected: 119.00",
+  "Actual:   100.00",
+  "CartTests.cs:line 42",
+  "Failed!  - Failed:     1, Passed:   150",
+]
+must_not_keep = ["\r", "Case050 ["]
+max_ratio = 0.3

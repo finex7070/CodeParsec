@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Entry point for `command` hooks. Never fails the session: without Python it stays silent.
+. "$(dirname "${BASH_SOURCE[0]}")/_python.sh"
+if [ -z "$CP_PY" ]; then
+  echo '{"systemMessage": "CodeParsec: no Python 3.11 or newer found; the engine stays off."}'
+  exit 0
+fi
+exec "$CP_PY" -m codeparsec.engine.launcher "$@"

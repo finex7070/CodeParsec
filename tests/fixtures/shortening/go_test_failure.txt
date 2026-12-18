@@ -1,0 +1,463 @@
+=== RUN   TestAuthCase00
+--- PASS: TestAuthCase00 (0.08s)
+=== RUN   TestAuthCase01
+--- PASS: TestAuthCase01 (0.10s)
+=== RUN   TestAuthCase02
+--- PASS: TestAuthCase02 (0.24s)
+=== RUN   TestAuthCase03
+--- PASS: TestAuthCase03 (0.34s)
+=== RUN   TestAuthCase04
+--- PASS: TestAuthCase04 (0.73s)
+=== RUN   TestAuthCase05
+--- PASS: TestAuthCase05 (0.00s)
+=== RUN   TestAuthCase06
+--- PASS: TestAuthCase06 (0.88s)
+=== RUN   TestAuthCase07
+--- PASS: TestAuthCase07 (0.52s)
+=== RUN   TestAuthCase08
+--- PASS: TestAuthCase08 (0.43s)
+=== RUN   TestAuthCase09
+--- PASS: TestAuthCase09 (0.49s)
+=== RUN   TestAuthCase10
+--- PASS: TestAuthCase10 (0.97s)
+=== RUN   TestAuthCase11
+--- PASS: TestAuthCase11 (0.74s)
+=== RUN   TestAuthCase12
+--- PASS: TestAuthCase12 (0.85s)
+=== RUN   TestAuthCase13
+--- PASS: TestAuthCase13 (0.43s)
+=== RUN   TestAuthCase14
+--- PASS: TestAuthCase14 (0.67s)
+=== RUN   TestAuthCase15
+--- PASS: TestAuthCase15 (0.93s)
+=== RUN   TestAuthCase16
+--- PASS: TestAuthCase16 (0.26s)
+=== RUN   TestAuthCase17
+--- PASS: TestAuthCase17 (0.46s)
+=== RUN   TestAuthCase18
+--- PASS: TestAuthCase18 (0.58s)
+=== RUN   TestAuthCase19
+--- PASS: TestAuthCase19 (0.96s)
+=== RUN   TestAuthCase20
+--- PASS: TestAuthCase20 (0.50s)
+=== RUN   TestAuthCase21
+--- PASS: TestAuthCase21 (0.26s)
+=== RUN   TestAuthCase22
+--- PASS: TestAuthCase22 (0.86s)
+=== RUN   TestAuthCase23
+--- PASS: TestAuthCase23 (0.57s)
+=== RUN   TestAuthCase24
+--- PASS: TestAuthCase24 (0.25s)
+=== RUN   TestAuthCase25
+--- PASS: TestAuthCase25 (0.14s)
+=== RUN   TestAuthCase26
+--- PASS: TestAuthCase26 (0.96s)
+=== RUN   TestAuthCase27
+--- PASS: TestAuthCase27 (0.97s)
+=== RUN   TestAuthCase28
+--- PASS: TestAuthCase28 (0.72s)
+=== RUN   TestAuthCase29
+--- PASS: TestAuthCase29 (0.14s)
+=== RUN   TestAuthCase30
+--- PASS: TestAuthCase30 (0.28s)
+=== RUN   TestAuthCase31
+--- PASS: TestAuthCase31 (0.18s)
+=== RUN   TestAuthCase32
+--- PASS: TestAuthCase32 (0.58s)
+=== RUN   TestAuthCase33
+--- PASS: TestAuthCase33 (0.82s)
+=== RUN   TestAuthCase34
+--- PASS: TestAuthCase34 (0.53s)
+=== RUN   TestAuthCase35
+--- PASS: TestAuthCase35 (0.04s)
+=== RUN   TestAuthCase36
+--- PASS: TestAuthCase36 (0.32s)
+=== RUN   TestAuthCase37
+--- PASS: TestAuthCase37 (0.81s)
+=== RUN   TestAuthCase38
+--- PASS: TestAuthCase38 (0.66s)
+=== RUN   TestAuthCase39
+--- PASS: TestAuthCase39 (0.54s)
+=== RUN   TestAuthCase40
+--- PASS: TestAuthCase40 (0.85s)
+=== RUN   TestAuthCase41
+--- PASS: TestAuthCase41 (0.46s)
+=== RUN   TestAuthCase42
+--- PASS: TestAuthCase42 (0.58s)
+=== RUN   TestAuthCase43
+--- PASS: TestAuthCase43 (0.08s)
+=== RUN   TestAuthCase44
+--- PASS: TestAuthCase44 (0.00s)
+PASS
+ok  	github.com/example/svc/internal/auth	0.650s
+=== RUN   TestCartCase00
+--- PASS: TestCartCase00 (0.69s)
+=== RUN   TestCartCase01
+--- PASS: TestCartCase01 (0.05s)
+=== RUN   TestCartCase02
+--- PASS: TestCartCase02 (0.02s)
+=== RUN   TestCartCase03
+--- PASS: TestCartCase03 (0.51s)
+=== RUN   TestCartCase04
+--- PASS: TestCartCase04 (0.64s)
+=== RUN   TestCartCase05
+--- PASS: TestCartCase05 (0.74s)
+=== RUN   TestCartCase06
+--- PASS: TestCartCase06 (0.55s)
+=== RUN   TestCartCase07
+--- PASS: TestCartCase07 (0.99s)
+=== RUN   TestCartCase08
+--- PASS: TestCartCase08 (0.47s)
+=== RUN   TestCartCase09
+--- PASS: TestCartCase09 (0.24s)
+=== RUN   TestCartCase10
+--- PASS: TestCartCase10 (0.06s)
+=== RUN   TestCartCase11
+--- PASS: TestCartCase11 (0.15s)
+=== RUN   TestCartCase12
+--- PASS: TestCartCase12 (0.03s)
+=== RUN   TestCartCase13
+--- PASS: TestCartCase13 (0.86s)
+=== RUN   TestCartCase14
+--- PASS: TestCartCase14 (0.36s)
+=== RUN   TestCartCase15
+--- PASS: TestCartCase15 (0.52s)
+=== RUN   TestCartCase16
+--- PASS: TestCartCase16 (0.43s)
+=== RUN   TestCartCase17
+--- PASS: TestCartCase17 (0.95s)
+=== RUN   TestCartCase18
+--- PASS: TestCartCase18 (0.65s)
+=== RUN   TestCartCase19
+--- PASS: TestCartCase19 (0.73s)
+=== RUN   TestCartCase20
+--- PASS: TestCartCase20 (0.61s)
+=== RUN   TestCartCase21
+--- PASS: TestCartCase21 (0.98s)
+=== RUN   TestCartCase22
+--- PASS: TestCartCase22 (0.14s)
+=== RUN   TestCartCase23
+--- PASS: TestCartCase23 (0.72s)
+=== RUN   TestCartCase24
+--- PASS: TestCartCase24 (0.70s)
+=== RUN   TestCartCase25
+--- PASS: TestCartCase25 (0.86s)
+=== RUN   TestCartCase26
+--- PASS: TestCartCase26 (0.77s)
+=== RUN   TestCartCase27
+--- PASS: TestCartCase27 (0.79s)
+=== RUN   TestCartCase28
+--- PASS: TestCartCase28 (0.20s)
+=== RUN   TestCartCase29
+--- PASS: TestCartCase29 (0.33s)
+=== RUN   TestCartCase30
+--- PASS: TestCartCase30 (0.27s)
+=== RUN   TestCartCase31
+--- PASS: TestCartCase31 (0.10s)
+=== RUN   TestCartCase32
+--- PASS: TestCartCase32 (0.00s)
+=== RUN   TestCartCase33
+--- PASS: TestCartCase33 (0.22s)
+=== RUN   TestCartCase34
+--- PASS: TestCartCase34 (0.02s)
+=== RUN   TestCartCase35
+--- PASS: TestCartCase35 (0.12s)
+=== RUN   TestCartCase36
+--- PASS: TestCartCase36 (0.02s)
+=== RUN   TestCartCase37
+--- PASS: TestCartCase37 (0.53s)
+=== RUN   TestCartCase38
+--- PASS: TestCartCase38 (0.77s)
+=== RUN   TestCartCase39
+--- PASS: TestCartCase39 (0.47s)
+=== RUN   TestCartCase40
+--- PASS: TestCartCase40 (0.37s)
+=== RUN   TestCartCase41
+--- PASS: TestCartCase41 (0.14s)
+=== RUN   TestCartCase42
+--- PASS: TestCartCase42 (0.31s)
+=== RUN   TestCartCase43
+--- PASS: TestCartCase43 (0.44s)
+=== RUN   TestCartCase44
+--- PASS: TestCartCase44 (0.97s)
+PASS
+ok  	github.com/example/svc/internal/cart	0.641s
+=== RUN   TestConfigCase00
+--- PASS: TestConfigCase00 (0.42s)
+=== RUN   TestConfigCase01
+--- PASS: TestConfigCase01 (0.07s)
+=== RUN   TestConfigCase02
+--- PASS: TestConfigCase02 (0.44s)
+=== RUN   TestConfigCase03
+--- PASS: TestConfigCase03 (0.21s)
+=== RUN   TestConfigCase04
+--- PASS: TestConfigCase04 (0.71s)
+=== RUN   TestConfigCase05
+--- PASS: TestConfigCase05 (0.49s)
+=== RUN   TestConfigCase06
+--- PASS: TestConfigCase06 (0.13s)
+=== RUN   TestConfigCase07
+--- PASS: TestConfigCase07 (0.73s)
+=== RUN   TestConfigCase08
+--- PASS: TestConfigCase08 (0.19s)
+=== RUN   TestConfigCase09
+--- PASS: TestConfigCase09 (0.60s)
+=== RUN   TestConfigCase10
+--- PASS: TestConfigCase10 (0.53s)
+=== RUN   TestConfigCase11
+--- PASS: TestConfigCase11 (0.75s)
+=== RUN   TestConfigCase12
+--- PASS: TestConfigCase12 (0.84s)
+=== RUN   TestConfigCase13
+--- PASS: TestConfigCase13 (0.43s)
+=== RUN   TestConfigCase14
+--- PASS: TestConfigCase14 (0.34s)
+=== RUN   TestConfigCase15
+--- PASS: TestConfigCase15 (0.41s)
+=== RUN   TestConfigCase16
+--- PASS: TestConfigCase16 (0.52s)
+=== RUN   TestConfigCase17
+--- PASS: TestConfigCase17 (0.22s)
+=== RUN   TestConfigCase18
+--- PASS: TestConfigCase18 (0.16s)
+=== RUN   TestConfigCase19
+--- PASS: TestConfigCase19 (0.43s)
+=== RUN   TestConfigCase20
+--- PASS: TestConfigCase20 (0.33s)
+=== RUN   TestConfigCase21
+--- PASS: TestConfigCase21 (0.30s)
+=== RUN   TestConfigCase22
+--- PASS: TestConfigCase22 (0.66s)
+=== RUN   TestConfigCase23
+--- PASS: TestConfigCase23 (0.62s)
+=== RUN   TestConfigCase24
+--- PASS: TestConfigCase24 (0.21s)
+=== RUN   TestConfigCase25
+--- PASS: TestConfigCase25 (0.95s)
+=== RUN   TestConfigCase26
+--- PASS: TestConfigCase26 (0.77s)
+=== RUN   TestConfigCase27
+--- PASS: TestConfigCase27 (0.89s)
+=== RUN   TestConfigCase28
+--- PASS: TestConfigCase28 (0.83s)
+=== RUN   TestConfigCase29
+--- PASS: TestConfigCase29 (0.81s)
+=== RUN   TestConfigCase30
+--- PASS: TestConfigCase30 (0.02s)
+=== RUN   TestParseConfig/missing_port
+    config_test.go:42: ParseConfig("testdata/no_port.yaml"): got port 0, want 8080
+    config_test.go:43: unexpected error: <nil>
+--- FAIL: TestParseConfig/missing_port (0.00s)
+=== RUN   TestConfigCase32
+--- PASS: TestConfigCase32 (0.75s)
+=== RUN   TestConfigCase33
+--- PASS: TestConfigCase33 (0.23s)
+=== RUN   TestConfigCase34
+--- PASS: TestConfigCase34 (0.02s)
+=== RUN   TestConfigCase35
+--- PASS: TestConfigCase35 (0.71s)
+=== RUN   TestConfigCase36
+--- PASS: TestConfigCase36 (0.50s)
+=== RUN   TestConfigCase37
+--- PASS: TestConfigCase37 (0.20s)
+=== RUN   TestConfigCase38
+--- PASS: TestConfigCase38 (0.31s)
+=== RUN   TestConfigCase39
+--- PASS: TestConfigCase39 (0.34s)
+=== RUN   TestConfigCase40
+--- PASS: TestConfigCase40 (0.20s)
+=== RUN   TestConfigCase41
+--- PASS: TestConfigCase41 (0.37s)
+=== RUN   TestConfigCase42
+--- PASS: TestConfigCase42 (0.50s)
+=== RUN   TestConfigCase43
+--- PASS: TestConfigCase43 (0.77s)
+=== RUN   TestConfigCase44
+--- PASS: TestConfigCase44 (0.27s)
+FAIL
+FAIL	github.com/example/svc/internal/config	0.018s
+=== RUN   TestHttpapiCase00
+--- PASS: TestHttpapiCase00 (0.82s)
+=== RUN   TestHttpapiCase01
+--- PASS: TestHttpapiCase01 (0.90s)
+=== RUN   TestHttpapiCase02
+--- PASS: TestHttpapiCase02 (0.02s)
+=== RUN   TestHttpapiCase03
+--- PASS: TestHttpapiCase03 (0.54s)
+=== RUN   TestHttpapiCase04
+--- PASS: TestHttpapiCase04 (0.53s)
+=== RUN   TestHttpapiCase05
+--- PASS: TestHttpapiCase05 (0.66s)
+=== RUN   TestHttpapiCase06
+--- PASS: TestHttpapiCase06 (0.64s)
+=== RUN   TestHttpapiCase07
+--- PASS: TestHttpapiCase07 (0.62s)
+=== RUN   TestHttpapiCase08
+--- PASS: TestHttpapiCase08 (0.88s)
+=== RUN   TestHttpapiCase09
+--- PASS: TestHttpapiCase09 (0.84s)
+=== RUN   TestHttpapiCase10
+--- PASS: TestHttpapiCase10 (0.89s)
+=== RUN   TestHttpapiCase11
+--- PASS: TestHttpapiCase11 (0.80s)
+=== RUN   TestHttpapiCase12
+--- PASS: TestHttpapiCase12 (0.73s)
+=== RUN   TestHttpapiCase13
+--- PASS: TestHttpapiCase13 (0.90s)
+=== RUN   TestHttpapiCase14
+--- PASS: TestHttpapiCase14 (0.04s)
+=== RUN   TestHttpapiCase15
+--- PASS: TestHttpapiCase15 (0.33s)
+=== RUN   TestHttpapiCase16
+--- PASS: TestHttpapiCase16 (0.96s)
+=== RUN   TestHttpapiCase17
+--- PASS: TestHttpapiCase17 (0.21s)
+=== RUN   TestHttpapiCase18
+--- PASS: TestHttpapiCase18 (0.49s)
+=== RUN   TestHttpapiCase19
+--- PASS: TestHttpapiCase19 (0.58s)
+=== RUN   TestHttpapiCase20
+--- PASS: TestHttpapiCase20 (0.08s)
+=== RUN   TestHttpapiCase21
+--- PASS: TestHttpapiCase21 (0.32s)
+=== RUN   TestHttpapiCase22
+--- PASS: TestHttpapiCase22 (0.20s)
+=== RUN   TestHttpapiCase23
+--- PASS: TestHttpapiCase23 (0.29s)
+=== RUN   TestHttpapiCase24
+--- PASS: TestHttpapiCase24 (0.33s)
+=== RUN   TestHttpapiCase25
+--- PASS: TestHttpapiCase25 (0.14s)
+=== RUN   TestHttpapiCase26
+--- PASS: TestHttpapiCase26 (0.79s)
+=== RUN   TestHttpapiCase27
+--- PASS: TestHttpapiCase27 (0.22s)
+=== RUN   TestHttpapiCase28
+--- PASS: TestHttpapiCase28 (0.21s)
+=== RUN   TestHttpapiCase29
+--- PASS: TestHttpapiCase29 (0.32s)
+=== RUN   TestHttpapiCase30
+--- PASS: TestHttpapiCase30 (0.70s)
+=== RUN   TestHttpapiCase31
+--- PASS: TestHttpapiCase31 (0.26s)
+=== RUN   TestHttpapiCase32
+--- PASS: TestHttpapiCase32 (0.20s)
+=== RUN   TestHttpapiCase33
+--- PASS: TestHttpapiCase33 (0.44s)
+=== RUN   TestHttpapiCase34
+--- PASS: TestHttpapiCase34 (0.68s)
+=== RUN   TestHttpapiCase35
+--- PASS: TestHttpapiCase35 (0.48s)
+=== RUN   TestHttpapiCase36
+--- PASS: TestHttpapiCase36 (0.76s)
+=== RUN   TestHttpapiCase37
+--- PASS: TestHttpapiCase37 (0.04s)
+=== RUN   TestHttpapiCase38
+--- PASS: TestHttpapiCase38 (0.67s)
+=== RUN   TestHttpapiCase39
+--- PASS: TestHttpapiCase39 (0.82s)
+=== RUN   TestHttpapiCase40
+--- PASS: TestHttpapiCase40 (0.06s)
+=== RUN   TestHttpapiCase41
+--- PASS: TestHttpapiCase41 (0.78s)
+=== RUN   TestHttpapiCase42
+--- PASS: TestHttpapiCase42 (0.12s)
+=== RUN   TestHttpapiCase43
+--- PASS: TestHttpapiCase43 (0.21s)
+=== RUN   TestHttpapiCase44
+--- PASS: TestHttpapiCase44 (0.61s)
+PASS
+ok  	github.com/example/svc/internal/httpapi	0.308s
+=== RUN   TestStoreCase00
+--- PASS: TestStoreCase00 (0.05s)
+=== RUN   TestStoreCase01
+--- PASS: TestStoreCase01 (0.69s)
+=== RUN   TestStoreCase02
+--- PASS: TestStoreCase02 (0.35s)
+=== RUN   TestStoreCase03
+--- PASS: TestStoreCase03 (0.47s)
+=== RUN   TestStoreCase04
+--- PASS: TestStoreCase04 (0.48s)
+=== RUN   TestStoreCase05
+--- PASS: TestStoreCase05 (0.80s)
+=== RUN   TestStoreCase06
+--- PASS: TestStoreCase06 (0.27s)
+=== RUN   TestStoreCase07
+--- PASS: TestStoreCase07 (0.50s)
+=== RUN   TestStoreCase08
+--- PASS: TestStoreCase08 (0.02s)
+=== RUN   TestStoreCase09
+--- PASS: TestStoreCase09 (0.00s)
+=== RUN   TestStoreCase10
+--- PASS: TestStoreCase10 (0.99s)
+=== RUN   TestStoreCase11
+--- PASS: TestStoreCase11 (0.32s)
+=== RUN   TestStoreCase12
+--- PASS: TestStoreCase12 (0.50s)
+=== RUN   TestStoreCase13
+--- PASS: TestStoreCase13 (0.43s)
+=== RUN   TestStoreCase14
+--- PASS: TestStoreCase14 (0.49s)
+=== RUN   TestStoreCase15
+--- PASS: TestStoreCase15 (0.29s)
+=== RUN   TestStoreCase16
+--- PASS: TestStoreCase16 (0.31s)
+=== RUN   TestStoreCase17
+--- PASS: TestStoreCase17 (0.53s)
+=== RUN   TestStoreCase18
+--- PASS: TestStoreCase18 (0.80s)
+=== RUN   TestStoreCase19
+--- PASS: TestStoreCase19 (0.66s)
+=== RUN   TestStoreCase20
+--- PASS: TestStoreCase20 (0.78s)
+=== RUN   TestStoreCase21
+--- PASS: TestStoreCase21 (0.46s)
+=== RUN   TestStoreCase22
+--- PASS: TestStoreCase22 (0.03s)
+=== RUN   TestStoreCase23
+--- PASS: TestStoreCase23 (0.50s)
+=== RUN   TestStoreCase24
+--- PASS: TestStoreCase24 (0.52s)
+=== RUN   TestStoreCase25
+--- PASS: TestStoreCase25 (0.67s)
+=== RUN   TestStoreCase26
+--- PASS: TestStoreCase26 (0.02s)
+=== RUN   TestStoreCase27
+--- PASS: TestStoreCase27 (0.78s)
+=== RUN   TestStoreCase28
+--- PASS: TestStoreCase28 (0.33s)
+=== RUN   TestStoreCase29
+--- PASS: TestStoreCase29 (0.52s)
+=== RUN   TestStoreCase30
+--- PASS: TestStoreCase30 (0.97s)
+=== RUN   TestStoreCase31
+--- PASS: TestStoreCase31 (0.71s)
+=== RUN   TestStoreCase32
+--- PASS: TestStoreCase32 (0.22s)
+=== RUN   TestStoreCase33
+--- PASS: TestStoreCase33 (0.59s)
+=== RUN   TestStoreCase34
+--- PASS: TestStoreCase34 (0.09s)
+=== RUN   TestStoreCase35
+--- PASS: TestStoreCase35 (0.09s)
+=== RUN   TestStoreCase36
+--- PASS: TestStoreCase36 (0.57s)
+=== RUN   TestStoreCase37
+--- PASS: TestStoreCase37 (0.35s)
+=== RUN   TestStoreCase38
+--- PASS: TestStoreCase38 (0.21s)
+=== RUN   TestStoreCase39
+--- PASS: TestStoreCase39 (0.50s)
+=== RUN   TestStoreCase40
+--- PASS: TestStoreCase40 (0.73s)
+=== RUN   TestStoreCase41
+--- PASS: TestStoreCase41 (0.04s)
+=== RUN   TestStoreCase42
+--- PASS: TestStoreCase42 (0.07s)
+=== RUN   TestStoreCase43
+--- PASS: TestStoreCase43 (0.10s)
+=== RUN   TestStoreCase44
+--- PASS: TestStoreCase44 (0.51s)
+PASS
+ok  	github.com/example/svc/internal/store	0.855s
+FAIL

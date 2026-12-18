@@ -1,0 +1,4 @@
+description = "git log --oneline: 400 commits; the newest ones must stay visible"
+tool = "Bash"
+command = "git log --oneline -n 400"
+must_keep = ["a1b2c3d Revert \"Speed up search index\" because of memory spikes"]

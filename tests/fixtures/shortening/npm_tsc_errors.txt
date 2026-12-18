@@ -1,0 +1,62 @@
+
+> shop-web@2.4.0 build
+> tsc -p tsconfig.build.json && vite build
+
+src/features/search/List0.tsx(19,20): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/search/Item1.tsx(9,21): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/checkout/Item2.tsx(16,3): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/cart/Form3.tsx(6,30): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/checkout/Item4.tsx(5,30): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/checkout/Form5.tsx(17,2): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/search/Item6.tsx(11,2): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/cart/Panel7.tsx(3,14): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/search/Panel8.tsx(10,7): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/cart/List9.tsx(1,37): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/search/Form10.tsx(18,11): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/cart/Form11.tsx(15,33): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/cart/CartSummary.tsx(42,7): error TS2322: Type 'string' is not assignable to type 'number'.
+src/api/client.ts(118,21): error TS2345: Argument of type 'RequestInit | undefined' is not assignable to parameter of type 'RequestInit'.
+src/features/checkout/Form12.tsx(11,26): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/checkout/Panel13.tsx(9,20): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/search/List14.tsx(10,15): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/profile/List15.tsx(17,18): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/checkout/List16.tsx(9,21): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/profile/Form17.tsx(10,16): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/search/List18.tsx(8,5): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/cart/Form19.tsx(16,39): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/search/List20.tsx(6,37): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/cart/Form21.tsx(5,28): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/profile/List22.tsx(1,11): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+src/features/profile/Panel23.tsx(1,11): error TS2307: Cannot find module '@/lib/legacy-format' or its corresponding type declarations.
+
+Found 26 errors in 25 files.
+
+Errors  Files
+     1  src/features/search/List0.tsx
+     1  src/features/search/Item1.tsx
+     1  src/features/checkout/Item2.tsx
+     1  src/features/cart/Form3.tsx
+     1  src/features/checkout/Item4.tsx
+     1  src/features/checkout/Form5.tsx
+     1  src/features/search/Item6.tsx
+     1  src/features/cart/Panel7.tsx
+     1  src/features/search/Panel8.tsx
+     1  src/features/cart/List9.tsx
+     1  src/features/search/Form10.tsx
+     1  src/features/cart/Form11.tsx
+     1  src/features/checkout/Form12.tsx
+     1  src/features/checkout/Panel13.tsx
+     1  src/features/search/List14.tsx
+     1  src/features/profile/List15.tsx
+     1  src/features/checkout/List16.tsx
+     1  src/features/profile/Form17.tsx
+     1  src/features/search/List18.tsx
+     1  src/features/cart/Form19.tsx
+     1  src/features/search/List20.tsx
+     1  src/features/cart/Form21.tsx
+     1  src/features/profile/List22.tsx
+     1  src/features/profile/Panel23.tsx
+npm ERR! code 2
+npm ERR! path /home/dev/shop-web
+npm ERR! command failed
+npm ERR! command sh -c tsc -p tsconfig.build.json && vite build

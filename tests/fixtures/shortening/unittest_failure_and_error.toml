@@ -1,0 +1,14 @@
+description = "unittest -v: 220 ok lines, one FAIL and one ERROR with tracebacks"
+tool = "Bash"
+command = "python -m unittest discover -v"
+must_keep = [
+  "test_nested_generics (tests.test_compiler.ParserTest.test_nested_generics) ... FAIL",
+  "test_unicode_identifiers (tests.test_compiler.LexerTest.test_unicode_identifiers) ... ERROR",
+  "compiler.lexer.LexError: unexpected character 'ö' at 2",
+  "AssertionError: 1 != 2",
+  'File "/home/dev/compiler/tests/test_compiler.py", line 133, in test_nested_generics',
+  "Ran 222 tests in 1.204s",
+  "FAILED (failures=1, errors=1)",
+]
+must_not_keep = ["test_rule_100 "]
+max_ratio = 0.3

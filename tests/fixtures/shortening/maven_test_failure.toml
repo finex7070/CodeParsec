@@ -1,0 +1,11 @@
+description = "Maven: 320 download lines, one failing JUnit test, BUILD FAILURE"
+tool = "Bash"
+command = "mvn -B test"
+must_keep = [
+  "org.opentest4j.AssertionFailedError: expected: <90.00> but was: <100.00>",
+  "OrderServiceTest.shouldApplyDiscount:57 expected: <90.00> but was: <100.00>",
+  "Tests run: 120, Failures: 1, Errors: 0, Skipped: 2",
+  "BUILD FAILURE",
+  "There are test failures.",
+]
+max_ratio = 0.4

@@ -1,0 +1,10 @@
+description = "msbuild in PowerShell with CRLF line ends: one CS0165 error among 220 project lines"
+tool = "PowerShell"
+command = "msbuild Tools.sln /m"
+must_keep = [
+  "Exporter.cs(214,22): error CS0165: Use of unassigned local variable 'writer'",
+  "Build FAILED.",
+  "1 Error(s)",
+]
+must_not_keep = ["\r"]
+max_ratio = 0.3

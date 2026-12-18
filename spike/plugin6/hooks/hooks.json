@@ -1,0 +1,4 @@
+{ "hooks": {
+  "SessionStart": [ { "hooks": [ { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hook.py\"", "timeout": 10 } ] } ],
+  "PreToolUse": [ { "matcher": "Write|Edit", "hooks": [ { "type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hook.py\"", "timeout": 10 } ] } ]
+} }

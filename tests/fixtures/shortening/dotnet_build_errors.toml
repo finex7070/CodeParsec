@@ -1,0 +1,12 @@
+description = "dotnet build: two CS errors among 60 obsolete warnings printed twice"
+tool = "Bash"
+command = "dotnet build Shop.sln"
+must_keep = [
+  'CheckoutController.cs(57,31): error CS1061',
+  'OrderProfile.cs(23,9): error CS0246',
+  "Build FAILED.",
+  "2 Error(s)",
+  "60 Warning(s)",
+  "CS0618",
+]
+max_ratio = 0.4

@@ -1,0 +1,11 @@
+description = "go test -v ./...: 225 tests, one failing subtest with its t.Errorf lines"
+tool = "Bash"
+command = "go test -v ./..."
+must_keep = [
+  "--- FAIL: TestParseConfig/missing_port (0.00s)",
+  'config_test.go:42: ParseConfig("testdata/no_port.yaml"): got port 0, want 8080',
+  "config_test.go:43: unexpected error: <nil>",
+  "FAIL\tgithub.com/example/svc/internal/config\t0.018s",
+]
+must_not_keep = ["--- PASS: TestCartCase20"]
+max_ratio = 0.3

@@ -1,0 +1,9 @@
+description = "Build output with German umlauts in paths and identifiers"
+tool = "Bash"
+command = "dotnet build Spiel.csproj"
+must_keep = [
+  "C:\\Projekte\\Spiel\\Assets\\Skripte\\Gegner\\GegnerKI.cs(57,21): error CS0103: The name 'größe' does not exist in the current context",
+  "C:\\Projekte\\Spiel\\Assets\\Skripte\\Menü\\Übersicht.cs(12,5): warning CS0168",
+  "Build FAILED.",
+]
+max_ratio = 0.3

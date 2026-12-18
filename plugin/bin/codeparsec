@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Command line of CodeParsec. Claude Code puts this folder on the PATH of its Bash tool.
+. "$(dirname "${BASH_SOURCE[0]}")/_python.sh"
+if [ -z "$CP_PY" ]; then
+  echo "CodeParsec: no Python 3.11 or newer found." >&2
+  exit 1
+fi
+exec "$CP_PY" -m codeparsec.engine.cli "$@"

@@ -1,0 +1,10 @@
+description = "ASP.NET log: a NullReferenceException trace repeated 38 times and a TimeoutException trace 3 times"
+tool = "PowerShell"
+command = "Get-Job | Receive-Job -Keep"
+must_keep = [
+  "System.NullReferenceException: Object reference not set to an instance of an object.",
+  'CartService.cs:line 88',
+  "System.TimeoutException: The operation has timed out after 00:00:30.",
+  'PspClient.cs:line 142',
+]
+max_ratio = 0.3

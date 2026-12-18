@@ -1,0 +1,1509 @@
+{
+ "tasks": {
+  "p_review": {
+   "sonnet": {
+    "ohne": {
+     "cost": {
+      "mean": 0.0933,
+      "min": 0.0771,
+      "max": 0.1094
+     },
+     "tokens": {
+      "mean": 35848.1,
+      "min": 29110.5,
+      "max": 42585.7
+     },
+     "wall": {
+      "mean": 10.85,
+      "min": 9.3,
+      "max": 12.4
+     },
+     "calls": {
+      "mean": 2.5,
+      "min": 2.0,
+      "max": 3.0
+     },
+     "context": {
+      "mean": 36550.0,
+      "min": 33440.0,
+      "max": 39660.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.1098,
+      "min": 0.1084,
+      "max": 0.1113
+     },
+     "tokens": {
+      "mean": 39671.05,
+      "min": 38943.55,
+      "max": 40398.55
+     },
+     "wall": {
+      "mean": 10.1,
+      "min": 9.1,
+      "max": 11.1
+     },
+     "calls": {
+      "mean": 2.0,
+      "min": 2.0,
+      "max": 2.0
+     },
+     "context": {
+      "mean": 41303.0,
+      "min": 41303.0,
+      "max": 41303.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 17.7,
+     "wall_change_pct": -6.9,
+     "ranges_overlap": true
+    }
+   },
+   "opus": {
+    "ohne": {
+     "cost": {
+      "mean": 0.1607,
+      "min": 0.1508,
+      "max": 0.1706
+     },
+     "tokens": {
+      "mean": 31226.525,
+      "min": 28412.55,
+      "max": 34040.5
+     },
+     "wall": {
+      "mean": 11.0,
+      "min": 9.8,
+      "max": 12.2
+     },
+     "calls": {
+      "mean": 2.5,
+      "min": 2.0,
+      "max": 3.0
+     },
+     "context": {
+      "mean": 33713.5,
+      "min": 33118.0,
+      "max": 34309.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.2167,
+      "min": 0.2143,
+      "max": 0.219
+     },
+     "tokens": {
+      "mean": 42201.45,
+      "min": 39277.45,
+      "max": 45125.45
+     },
+     "wall": {
+      "mean": 16.55,
+      "min": 12.3,
+      "max": 20.8
+     },
+     "calls": {
+      "mean": 3.0,
+      "min": 2.0,
+      "max": 4.0
+     },
+     "context": {
+      "mean": 39088.0,
+      "min": 36686.0,
+      "max": 41490.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 34.9,
+     "wall_change_pct": 50.5,
+     "ranges_overlap": false
+    }
+   }
+  },
+  "p_tests": {
+   "sonnet": {
+    "ohne": {
+     "cost": {
+      "mean": 0.0868,
+      "min": 0.075,
+      "max": 0.0986
+     },
+     "tokens": {
+      "mean": 34639.875,
+      "min": 30806.55,
+      "max": 38473.2
+     },
+     "wall": {
+      "mean": 58.05,
+      "min": 42.4,
+      "max": 73.7
+     },
+     "calls": {
+      "mean": 3.0,
+      "min": 3.0,
+      "max": 3.0
+     },
+     "context": {
+      "mean": 34836.5,
+      "min": 31869.0,
+      "max": 37804.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.0745,
+      "min": 0.073,
+      "max": 0.0759
+     },
+     "tokens": {
+      "mean": 28202.825,
+      "min": 27562.1,
+      "max": 28843.55
+     },
+     "wall": {
+      "mean": 40.1,
+      "min": 38.6,
+      "max": 41.6
+     },
+     "calls": {
+      "mean": 2.0,
+      "min": 2.0,
+      "max": 2.0
+     },
+     "context": {
+      "mean": 33020.5,
+      "min": 32912.0,
+      "max": 33129.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": -14.2,
+     "wall_change_pct": -30.9,
+     "ranges_overlap": true
+    }
+   },
+   "opus": {
+    "ohne": {
+     "cost": {
+      "mean": 0.1591,
+      "min": 0.1548,
+      "max": 0.1635
+     },
+     "tokens": {
+      "mean": 33513.3,
+      "min": 31879.2,
+      "max": 35147.4
+     },
+     "wall": {
+      "mean": 45.7,
+      "min": 45.3,
+      "max": 46.1
+     },
+     "calls": {
+      "mean": 3.5,
+      "min": 3.0,
+      "max": 4.0
+     },
+     "context": {
+      "mean": 32272.0,
+      "min": 31921.0,
+      "max": 32623.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.1714,
+      "min": 0.166,
+      "max": 0.1769
+     },
+     "tokens": {
+      "mean": 35742.225,
+      "min": 33651.6,
+      "max": 37832.85
+     },
+     "wall": {
+      "mean": 45.55,
+      "min": 45.5,
+      "max": 45.6
+     },
+     "calls": {
+      "mean": 3.5,
+      "min": 3.0,
+      "max": 4.0
+     },
+     "context": {
+      "mean": 33622.5,
+      "min": 33477.0,
+      "max": 33768.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 7.7,
+     "wall_change_pct": -0.3,
+     "ranges_overlap": false
+    }
+   }
+  },
+  "p_vergleich": {
+   "sonnet": {
+    "ohne": {
+     "cost": {
+      "mean": 0.0667,
+      "min": 0.0661,
+      "max": 0.0673
+     },
+     "tokens": {
+      "mean": 25101.85,
+      "min": 24933.5,
+      "max": 25270.2
+     },
+     "wall": {
+      "mean": 6.55,
+      "min": 6.5,
+      "max": 6.6
+     },
+     "calls": {
+      "mean": 2.0,
+      "min": 2.0,
+      "max": 2.0
+     },
+     "context": {
+      "mean": 31881.0,
+      "min": 31714.0,
+      "max": 32048.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.0817,
+      "min": 0.074,
+      "max": 0.0895
+     },
+     "tokens": {
+      "mean": 31597.85,
+      "min": 27600.55,
+      "max": 35595.15
+     },
+     "wall": {
+      "mean": 9.05,
+      "min": 6.7,
+      "max": 11.4
+     },
+     "calls": {
+      "mean": 2.5,
+      "min": 2.0,
+      "max": 3.0
+     },
+     "context": {
+      "mean": 34469.0,
+      "min": 33493.0,
+      "max": 35445.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 22.4,
+     "wall_change_pct": 38.2,
+     "ranges_overlap": false
+    }
+   },
+   "opus": {
+    "ohne": {
+     "cost": {
+      "mean": 0.1367,
+      "min": 0.1344,
+      "max": 0.1391
+     },
+     "tokens": {
+      "mean": 25876.7,
+      "min": 25334.1,
+      "max": 26419.3
+     },
+     "wall": {
+      "mean": 9.7,
+      "min": 9.3,
+      "max": 10.1
+     },
+     "calls": {
+      "mean": 2.0,
+      "min": 2.0,
+      "max": 2.0
+     },
+     "context": {
+      "mean": 31815.0,
+      "min": 31763.0,
+      "max": 31867.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.149,
+      "min": 0.1489,
+      "max": 0.1492
+     },
+     "tokens": {
+      "mean": 27788.55,
+      "min": 27745.95,
+      "max": 27831.15
+     },
+     "wall": {
+      "mean": 8.45,
+      "min": 8.3,
+      "max": 8.6
+     },
+     "calls": {
+      "mean": 2.0,
+      "min": 2.0,
+      "max": 2.0
+     },
+     "context": {
+      "mean": 33484.0,
+      "min": 33470.0,
+      "max": 33498.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 9.0,
+     "wall_change_pct": -12.9,
+     "ranges_overlap": false
+    }
+   }
+  },
+  "u_api": {
+   "sonnet": {
+    "ohne": {
+     "cost": {
+      "mean": 0.1223,
+      "min": 0.1079,
+      "max": 0.1368
+     },
+     "tokens": {
+      "mean": 55380.325,
+      "min": 46125.95,
+      "max": 64634.7
+     },
+     "wall": {
+      "mean": 25.05,
+      "min": 20.3,
+      "max": 29.8
+     },
+     "calls": {
+      "mean": 5.5,
+      "min": 4.0,
+      "max": 7.0
+     },
+     "context": {
+      "mean": 36562.5,
+      "min": 35659.0,
+      "max": 37466.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.1087,
+      "min": 0.0865,
+      "max": 0.131
+     },
+     "tokens": {
+      "mean": 46332.675,
+      "min": 35453.5,
+      "max": 57211.85
+     },
+     "wall": {
+      "mean": 18.2,
+      "min": 14.3,
+      "max": 22.1
+     },
+     "calls": {
+      "mean": 4.0,
+      "min": 3.0,
+      "max": 5.0
+     },
+     "context": {
+      "mean": 36421.5,
+      "min": 33592.0,
+      "max": 39251.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": -11.1,
+     "wall_change_pct": -27.3,
+     "ranges_overlap": true
+    }
+   },
+   "opus": {
+    "ohne": {
+     "cost": {
+      "mean": 0.1945,
+      "min": 0.1901,
+      "max": 0.1988
+     },
+     "tokens": {
+      "mean": 42132.8,
+      "min": 41287.2,
+      "max": 42978.4
+     },
+     "wall": {
+      "mean": 24.25,
+      "min": 23.6,
+      "max": 24.9
+     },
+     "calls": {
+      "mean": 4.0,
+      "min": 4.0,
+      "max": 4.0
+     },
+     "context": {
+      "mean": 33649.0,
+      "min": 33313.0,
+      "max": 33985.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.3109,
+      "min": 0.2952,
+      "max": 0.3266
+     },
+     "tokens": {
+      "mean": 65746.875,
+      "min": 59506.6,
+      "max": 71987.15
+     },
+     "wall": {
+      "mean": 30.45,
+      "min": 25.1,
+      "max": 35.8
+     },
+     "calls": {
+      "mean": 5.0,
+      "min": 4.0,
+      "max": 6.0
+     },
+     "context": {
+      "mean": 45411.5,
+      "min": 45052.0,
+      "max": 45771.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 59.9,
+     "wall_change_pct": 25.6,
+     "ranges_overlap": false
+    }
+   }
+  },
+  "u_aufrufer": {
+   "sonnet": {
+    "ohne": {
+     "cost": {
+      "mean": 0.1018,
+      "min": 0.0997,
+      "max": 0.1039
+     },
+     "tokens": {
+      "mean": 43906.575,
+      "min": 42989.3,
+      "max": 44823.85
+     },
+     "wall": {
+      "mean": 19.3,
+      "min": 18.3,
+      "max": 20.3
+     },
+     "calls": {
+      "mean": 4.0,
+      "min": 4.0,
+      "max": 4.0
+     },
+     "context": {
+      "mean": 34530.5,
+      "min": 34360.0,
+      "max": 34701.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.109,
+      "min": 0.0991,
+      "max": 0.1188
+     },
+     "tokens": {
+      "mean": 46323.15,
+      "min": 40367.45,
+      "max": 52278.85
+     },
+     "wall": {
+      "mean": 17.9,
+      "min": 15.6,
+      "max": 20.2
+     },
+     "calls": {
+      "mean": 4.0,
+      "min": 3.0,
+      "max": 5.0
+     },
+     "context": {
+      "mean": 36497.0,
+      "min": 35559.0,
+      "max": 37435.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 7.1,
+     "wall_change_pct": -7.3,
+     "ranges_overlap": true
+    },
+    "plugin+exakt": {
+     "cost": {
+      "mean": 0.0899,
+      "min": 0.0886,
+      "max": 0.0912
+     },
+     "tokens": {
+      "mean": 35466.9,
+      "min": 35284.95,
+      "max": 35648.85
+     },
+     "wall": {
+      "mean": 17.2,
+      "min": 13.2,
+      "max": 21.2
+     },
+     "calls": {
+      "mean": 2.5,
+      "min": 2.0,
+      "max": 3.0
+     },
+     "context": {
+      "mean": 34759.0,
+      "min": 34729.0,
+      "max": 34789.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": -11.7,
+     "wall_change_pct": -10.9,
+     "ranges_overlap": false
+    }
+   },
+   "opus": {
+    "ohne": {
+     "cost": {
+      "mean": 0.2327,
+      "min": 0.2317,
+      "max": 0.2338
+     },
+     "tokens": {
+      "mean": 49559.375,
+      "min": 49311.5,
+      "max": 49807.25
+     },
+     "wall": {
+      "mean": 30.45,
+      "min": 30.0,
+      "max": 30.9
+     },
+     "calls": {
+      "mean": 4.0,
+      "min": 4.0,
+      "max": 4.0
+     },
+     "context": {
+      "mean": 36601.5,
+      "min": 36593.0,
+      "max": 36610.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.2501,
+      "min": 0.2433,
+      "max": 0.2569
+     },
+     "tokens": {
+      "mean": 54797.575,
+      "min": 53801.7,
+      "max": 55793.45
+     },
+     "wall": {
+      "mean": 28.35,
+      "min": 26.7,
+      "max": 30.0
+     },
+     "calls": {
+      "mean": 5.0,
+      "min": 5.0,
+      "max": 5.0
+     },
+     "context": {
+      "mean": 38174.5,
+      "min": 37245.0,
+      "max": 39104.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 7.5,
+     "wall_change_pct": -6.9,
+     "ranges_overlap": false
+    },
+    "plugin+exakt": {
+     "cost": {
+      "mean": 0.2133,
+      "min": 0.2119,
+      "max": 0.2147
+     },
+     "tokens": {
+      "mean": 43462.35,
+      "min": 43127.0,
+      "max": 43797.7
+     },
+     "wall": {
+      "mean": 28.55,
+      "min": 26.8,
+      "max": 30.3
+     },
+     "calls": {
+      "mean": 3.0,
+      "min": 3.0,
+      "max": 3.0
+     },
+     "context": {
+      "mean": 36350.0,
+      "min": 36331.0,
+      "max": 36369.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": -8.4,
+     "wall_change_pct": -6.2,
+     "ranges_overlap": false
+    }
+   }
+  },
+  "u_edit": {
+   "sonnet": {
+    "ohne": {
+     "cost": {
+      "mean": 0.0864,
+      "min": 0.0759,
+      "max": 0.097
+     },
+     "tokens": {
+      "mean": 33958.875,
+      "min": 30382.7,
+      "max": 37535.05
+     },
+     "wall": {
+      "mean": 7.5,
+      "min": 6.7,
+      "max": 8.3
+     },
+     "calls": {
+      "mean": 3.0,
+      "min": 3.0,
+      "max": 3.0
+     },
+     "context": {
+      "mean": 35550.5,
+      "min": 33120.0,
+      "max": 37981.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.0839,
+      "min": 0.0821,
+      "max": 0.0857
+     },
+     "tokens": {
+      "mean": 33146.975,
+      "min": 32520.4,
+      "max": 33773.55
+     },
+     "wall": {
+      "mean": 7.45,
+      "min": 7.3,
+      "max": 7.6
+     },
+     "calls": {
+      "mean": 3.0,
+      "min": 3.0,
+      "max": 3.0
+     },
+     "context": {
+      "mean": 35006.5,
+      "min": 34622.0,
+      "max": 35391.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": -2.9,
+     "wall_change_pct": -0.7,
+     "ranges_overlap": true
+    }
+   },
+   "opus": {
+    "ohne": {
+     "cost": {
+      "mean": 0.164,
+      "min": 0.154,
+      "max": 0.1741
+     },
+     "tokens": {
+      "mean": 34861.8,
+      "min": 30806.3,
+      "max": 38917.3
+     },
+     "wall": {
+      "mean": 11.1,
+      "min": 9.3,
+      "max": 12.9
+     },
+     "calls": {
+      "mean": 4.0,
+      "min": 3.0,
+      "max": 5.0
+     },
+     "context": {
+      "mean": 33270.0,
+      "min": 33171.0,
+      "max": 33369.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.2014,
+      "min": 0.1964,
+      "max": 0.2065
+     },
+     "tokens": {
+      "mean": 40237.6,
+      "min": 38022.95,
+      "max": 42452.25
+     },
+     "wall": {
+      "mean": 12.95,
+      "min": 12.8,
+      "max": 13.1
+     },
+     "calls": {
+      "mean": 3.5,
+      "min": 3.0,
+      "max": 4.0
+     },
+     "context": {
+      "mean": 38011.0,
+      "min": 37902.0,
+      "max": 38120.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 22.8,
+     "wall_change_pct": 16.7,
+     "ranges_overlap": false
+    }
+   }
+  },
+  "u_kontrolle": {
+   "sonnet": {
+    "ohne": {
+     "cost": {
+      "mean": 0.0679,
+      "min": 0.0677,
+      "max": 0.068
+     },
+     "tokens": {
+      "mean": 26109.975,
+      "min": 26046.95,
+      "max": 26173.0
+     },
+     "wall": {
+      "mean": 8.05,
+      "min": 8.0,
+      "max": 8.1
+     },
+     "calls": {
+      "mean": 2.0,
+      "min": 2.0,
+      "max": 2.0
+     },
+     "context": {
+      "mean": 31273.5,
+      "min": 31272.0,
+      "max": 31275.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.0743,
+      "min": 0.0742,
+      "max": 0.0744
+     },
+     "tokens": {
+      "mean": 28275.5,
+      "min": 28228.0,
+      "max": 28323.0
+     },
+     "wall": {
+      "mean": 8.4,
+      "min": 8.3,
+      "max": 8.5
+     },
+     "calls": {
+      "mean": 2.0,
+      "min": 2.0,
+      "max": 2.0
+     },
+     "context": {
+      "mean": 32772.0,
+      "min": 32772.0,
+      "max": 32772.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 9.5,
+     "wall_change_pct": 4.3,
+     "ranges_overlap": false
+    }
+   },
+   "opus": {
+    "ohne": {
+     "cost": {
+      "mean": 0.1397,
+      "min": 0.1391,
+      "max": 0.1403
+     },
+     "tokens": {
+      "mean": 26935.775,
+      "min": 26781.3,
+      "max": 27090.25
+     },
+     "wall": {
+      "mean": 10.25,
+      "min": 9.9,
+      "max": 10.6
+     },
+     "calls": {
+      "mean": 2.0,
+      "min": 2.0,
+      "max": 2.0
+     },
+     "context": {
+      "mean": 31380.5,
+      "min": 31379.0,
+      "max": 31382.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.1515,
+      "min": 0.1513,
+      "max": 0.1517
+     },
+     "tokens": {
+      "mean": 28830.25,
+      "min": 28780.25,
+      "max": 28880.25
+     },
+     "wall": {
+      "mean": 10.35,
+      "min": 10.0,
+      "max": 10.7
+     },
+     "calls": {
+      "mean": 2.0,
+      "min": 2.0,
+      "max": 2.0
+     },
+     "context": {
+      "mean": 32882.0,
+      "min": 32882.0,
+      "max": 32882.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 8.4,
+     "wall_change_pct": 1.0,
+     "ranges_overlap": false
+    }
+   }
+  },
+  "u_log": {
+   "sonnet": {
+    "ohne": {
+     "cost": {
+      "mean": 0.1207,
+      "min": 0.1084,
+      "max": 0.1331
+     },
+     "tokens": {
+      "mean": 48770.2,
+      "min": 45779.2,
+      "max": 51761.2
+     },
+     "wall": {
+      "mean": 17.2,
+      "min": 16.9,
+      "max": 17.5
+     },
+     "calls": {
+      "mean": 3.5,
+      "min": 3.0,
+      "max": 4.0
+     },
+     "context": {
+      "mean": 39834.0,
+      "min": 36754.0,
+      "max": 42914.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.1349,
+      "min": 0.1053,
+      "max": 0.1644
+     },
+     "tokens": {
+      "mean": 54840.675,
+      "min": 42869.15,
+      "max": 66812.2
+     },
+     "wall": {
+      "mean": 20.0,
+      "min": 17.2,
+      "max": 22.8
+     },
+     "calls": {
+      "mean": 4.0,
+      "min": 3.0,
+      "max": 5.0
+     },
+     "context": {
+      "mean": 43198.5,
+      "min": 36325.0,
+      "max": 50072.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": 11.7,
+     "wall_change_pct": 16.3,
+     "ranges_overlap": true
+    }
+   },
+   "opus": {
+    "ohne": {
+     "cost": {
+      "mean": 0.2718,
+      "min": 0.2635,
+      "max": 0.2801
+     },
+     "tokens": {
+      "mean": 57359.65,
+      "min": 55633.2,
+      "max": 59086.1
+     },
+     "wall": {
+      "mean": 26.6,
+      "min": 22.9,
+      "max": 30.3
+     },
+     "calls": {
+      "mean": 5.0,
+      "min": 4.0,
+      "max": 6.0
+     },
+     "context": {
+      "mean": 41997.0,
+      "min": 39165.0,
+      "max": 44829.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.2691,
+      "min": 0.2638,
+      "max": 0.2745
+     },
+     "tokens": {
+      "mean": 57950.425,
+      "min": 55347.6,
+      "max": 60553.25
+     },
+     "wall": {
+      "mean": 22.95,
+      "min": 20.9,
+      "max": 25.0
+     },
+     "calls": {
+      "mean": 5.5,
+      "min": 5.0,
+      "max": 6.0
+     },
+     "context": {
+      "mean": 42191.5,
+      "min": 41834.0,
+      "max": 42549.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": -1.0,
+     "wall_change_pct": -13.7,
+     "ranges_overlap": true
+    }
+   }
+  },
+  "u_szene": {
+   "sonnet": {
+    "ohne": {
+     "cost": {
+      "mean": 0.1153,
+      "min": 0.0978,
+      "max": 0.1329
+     },
+     "tokens": {
+      "mean": 49718.025,
+      "min": 39556.2,
+      "max": 59879.85
+     },
+     "wall": {
+      "mean": 19.4,
+      "min": 15.0,
+      "max": 23.8
+     },
+     "calls": {
+      "mean": 4.5,
+      "min": 3.0,
+      "max": 6.0
+     },
+     "context": {
+      "mean": 36957.5,
+      "min": 35422.0,
+      "max": 38493.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.0808,
+      "min": 0.0783,
+      "max": 0.0833
+     },
+     "tokens": {
+      "mean": 31198.0,
+      "min": 29271.45,
+      "max": 33124.55
+     },
+     "wall": {
+      "mean": 8.6,
+      "min": 8.2,
+      "max": 9.0
+     },
+     "calls": {
+      "mean": 2.5,
+      "min": 2.0,
+      "max": 3.0
+     },
+     "context": {
+      "mean": 34340.0,
+      "min": 34161.0,
+      "max": 34519.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": -29.9,
+     "wall_change_pct": -55.7,
+     "ranges_overlap": false
+    }
+   },
+   "opus": {
+    "ohne": {
+     "cost": {
+      "mean": 0.2667,
+      "min": 0.2657,
+      "max": 0.2677
+     },
+     "tokens": {
+      "mean": 61921.925,
+      "min": 61895.15,
+      "max": 61948.7
+     },
+     "wall": {
+      "mean": 31.95,
+      "min": 31.5,
+      "max": 32.4
+     },
+     "calls": {
+      "mean": 7.0,
+      "min": 7.0,
+      "max": 7.0
+     },
+     "context": {
+      "mean": 38268.5,
+      "min": 37774.0,
+      "max": 38763.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.1894,
+      "min": 0.1883,
+      "max": 0.1904
+     },
+     "tokens": {
+      "mean": 39533.225,
+      "min": 39444.1,
+      "max": 39622.35
+     },
+     "wall": {
+      "mean": 16.2,
+      "min": 14.1,
+      "max": 18.3
+     },
+     "calls": {
+      "mean": 4.0,
+      "min": 4.0,
+      "max": 4.0
+     },
+     "context": {
+      "mean": 35773.5,
+      "min": 35493.0,
+      "max": 36054.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": -29.0,
+     "wall_change_pct": -49.3,
+     "ranges_overlap": false
+    }
+   }
+  },
+  "u_verstehen": {
+   "sonnet": {
+    "ohne": {
+     "cost": {
+      "mean": 0.2629,
+      "min": 0.1984,
+      "max": 0.3275
+     },
+     "tokens": {
+      "mean": 102366.025,
+      "min": 80026.65,
+      "max": 124705.4
+     },
+     "wall": {
+      "mean": 30.05,
+      "min": 28.6,
+      "max": 31.5
+     },
+     "calls": {
+      "mean": 4.0,
+      "min": 4.0,
+      "max": 4.0
+     },
+     "context": {
+      "mean": 67998.5,
+      "min": 52931.0,
+      "max": 83066.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.1793,
+      "min": 0.1755,
+      "max": 0.183
+     },
+     "tokens": {
+      "mean": 73756.375,
+      "min": 72183.55,
+      "max": 75329.2
+     },
+     "wall": {
+      "mean": 30.8,
+      "min": 28.6,
+      "max": 33.0
+     },
+     "calls": {
+      "mean": 4.0,
+      "min": 3.0,
+      "max": 5.0
+     },
+     "context": {
+      "mean": 47282.5,
+      "min": 45010.0,
+      "max": 49555.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": -31.8,
+     "wall_change_pct": 2.5,
+     "ranges_overlap": false
+    }
+   },
+   "opus": {
+    "ohne": {
+     "cost": {
+      "mean": 0.4453,
+      "min": 0.4319,
+      "max": 0.4587
+     },
+     "tokens": {
+      "mean": 90302.9,
+      "min": 85443.5,
+      "max": 95162.3
+     },
+     "wall": {
+      "mean": 37.7,
+      "min": 34.9,
+      "max": 40.5
+     },
+     "calls": {
+      "mean": 4.5,
+      "min": 4.0,
+      "max": 5.0
+     },
+     "context": {
+      "mean": 57333.0,
+      "min": 57147.0,
+      "max": 57519.0
+     },
+     "passed": 1.0,
+     "n": 2
+    },
+    "plugin": {
+     "cost": {
+      "mean": 0.4043,
+      "min": 0.3745,
+      "max": 0.4341
+     },
+     "tokens": {
+      "mean": 85964.95,
+      "min": 79126.4,
+      "max": 92803.5
+     },
+     "wall": {
+      "mean": 40.9,
+      "min": 39.6,
+      "max": 42.2
+     },
+     "calls": {
+      "mean": 5.5,
+      "min": 5.0,
+      "max": 6.0
+     },
+     "context": {
+      "mean": 51529.0,
+      "min": 48805.0,
+      "max": 54253.0
+     },
+     "passed": 1.0,
+     "n": 2,
+     "cost_change_pct": -9.2,
+     "wall_change_pct": 8.5,
+     "ranges_overlap": true
+    }
+   }
+  }
+ },
+ "features": {
+  "sonnet": {
+   "auto_search": {
+    "calls": 22.0,
+    "raw_chars": 0.0,
+    "out_chars": 3804.0,
+    "saved_tokens": -954.0,
+    "ms": 0.0
+   },
+   "compress": {
+    "calls": 1.0,
+    "raw_chars": 2090.0,
+    "out_chars": 1616.0,
+    "saved_tokens": 118.0,
+    "ms": 0.0
+   },
+   "data": {
+    "calls": 3.0,
+    "raw_chars": 925248.0,
+    "out_chars": 6751.0,
+    "saved_tokens": 229624.0,
+    "ms": 72.2
+   },
+   "diff": {
+    "calls": 2.0,
+    "raw_chars": 45236.0,
+    "out_chars": 41462.0,
+    "saved_tokens": 944.0,
+    "ms": 122.6
+   },
+   "graph": {
+    "calls": 4.0,
+    "raw_chars": 5140.0,
+    "out_chars": 5140.0,
+    "saved_tokens": 0.0,
+    "ms": 779.7
+   },
+   "graph_build": {
+    "calls": 0.0,
+    "raw_chars": 0.0,
+    "out_chars": 0.0,
+    "saved_tokens": 0.0,
+    "ms": 2723206.8
+   },
+   "hooks": {
+    "calls": 164.0,
+    "raw_chars": 0.0,
+    "out_chars": 0.0,
+    "saved_tokens": 0.0,
+    "ms": 1319.6
+   },
+   "logs": {
+    "calls": 3.0,
+    "raw_chars": 5961375.0,
+    "out_chars": 26197.0,
+    "saved_tokens": 1483794.0,
+    "ms": 229.8
+   },
+   "sessions": {
+    "calls": 22.0,
+    "raw_chars": 0.0,
+    "out_chars": 0.0,
+    "saved_tokens": 0.0,
+    "ms": 0.0
+   }
+  },
+  "opus": {
+   "auto_search": {
+    "calls": 22.0,
+    "raw_chars": 0.0,
+    "out_chars": 3804.0,
+    "saved_tokens": -954.0,
+    "ms": 0.0
+   },
+   "code": {
+    "calls": 11.0,
+    "raw_chars": 6086685.0,
+    "out_chars": 146760.0,
+    "saved_tokens": 1484982.0,
+    "ms": 844.2
+   },
+   "compress": {
+    "calls": 1.0,
+    "raw_chars": 7980.0,
+    "out_chars": 5024.0,
+    "saved_tokens": 739.0,
+    "ms": 0.0
+   },
+   "data": {
+    "calls": 7.0,
+    "raw_chars": 2158912.0,
+    "out_chars": 8713.0,
+    "saved_tokens": 537549.0,
+    "ms": 142.2
+   },
+   "diff": {
+    "calls": 1.0,
+    "raw_chars": 22618.0,
+    "out_chars": 20731.0,
+    "saved_tokens": 472.0,
+    "ms": 61.7
+   },
+   "graph": {
+    "calls": 4.0,
+    "raw_chars": 5140.0,
+    "out_chars": 5140.0,
+    "saved_tokens": 0.0,
+    "ms": 1733.2
+   },
+   "graph_build": {
+    "calls": 0.0,
+    "raw_chars": 0.0,
+    "out_chars": 0.0,
+    "saved_tokens": 0.0,
+    "ms": 3444438.3
+   },
+   "hooks": {
+    "calls": 177.0,
+    "raw_chars": 0.0,
+    "out_chars": 0.0,
+    "saved_tokens": 0.0,
+    "ms": 308.2
+   },
+   "logs": {
+    "calls": 4.0,
+    "raw_chars": 7948500.0,
+    "out_chars": 22864.0,
+    "saved_tokens": 1981408.0,
+    "ms": 259.0
+   },
+   "sessions": {
+    "calls": 22.0,
+    "raw_chars": 0.0,
+    "out_chars": 0.0,
+    "saved_tokens": 0.0,
+    "ms": 0.0
+   }
+  }
+ },
+ "models": {
+  "sonnet": {
+   "ohne_cost": 1.124,
+   "ohne_wall": 202.0,
+   "ohne_tokens": 455799.825,
+   "plugin_cost": 1.037,
+   "plugin_wall": 170.6,
+   "plugin_tokens": 413345.075,
+   "passed_ohne": 1.0,
+   "passed_plugin": 1.0
+  },
+  "opus": {
+   "ohne_cost": 2.171,
+   "ohne_wall": 238.7,
+   "ohne_tokens": 453690.75,
+   "plugin_cost": 2.314,
+   "plugin_wall": 232.7,
+   "plugin_tokens": 478793.125,
+   "passed_ohne": 1.0,
+   "passed_plugin": 1.0
+  }
+ }
+}

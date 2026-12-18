@@ -1,0 +1,9 @@
+description = "Worker log: a TimeoutError traceback repeated 33 times, a ValueError and an AttributeError once each"
+tool = "Bash"
+command = "journalctl -u worker --since today --no-pager"
+must_keep = [
+  "TimeoutError: upstream did not answer within 30s",
+  "ValueError: invalid literal for int() with base 10: '12,5'",
+  "AttributeError: 'NoneType' object has no attribute 'render'",
+]
+max_ratio = 0.5

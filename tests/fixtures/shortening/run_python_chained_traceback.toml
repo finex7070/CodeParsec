@@ -1,0 +1,13 @@
+description = "codeparsec run: three chained tracebacks after 150 migration lines"
+tool = "run"
+command = "python manage.py migrate"
+exit_code = 1
+must_keep = [
+  "psycopg.OperationalError: connection is bad: Connection refused",
+  "During handling of the above exception, another exception occurred:",
+  "app.db.fallback.ReplicaUnavailable: replica-2.internal",
+  "The above exception was the direct cause of the following exception:",
+  "app.cli.MigrationAborted: tenant set eu-west",
+  'File "/srv/app/app/db/fallback.py", line 12, in connect',
+]
+max_ratio = 0.5

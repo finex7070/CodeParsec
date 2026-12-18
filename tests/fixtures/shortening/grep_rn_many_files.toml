@@ -1,0 +1,9 @@
+description = "grep -rn over 70 files: hits grouped by file, nothing dropped, one minified line capped"
+tool = "Bash"
+command = "grep -rn TODO src static"
+must_keep = [
+  "src/server/payment_gateway.py",
+  "311: " ,
+  "validate the webhook signature before trusting the payload",
+]
+must_keep_regex = ['(?m)^static/vendor/chart\.min\.js$', '\[\+\d+ chars\]']

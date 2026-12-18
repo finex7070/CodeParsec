@@ -1,0 +1,356 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.example:orders >-------------------------
+[INFO] Building orders 1.8.0-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/4.13.3/commons-lang3-4.13.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/4.13.3/commons-lang3-4.13.3.pom (23 kB at 107 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/4.16.4/commons-lang3-4.16.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/4.16.4/commons-lang3-4.16.4.pom (18 kB at 432 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.13.3/junit-jupiter-api-6.13.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.13.3/junit-jupiter-api-6.13.3.pom (5 kB at 652 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/5.4.6/commons-lang3-5.4.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/5.4.6/commons-lang3-5.4.6.pom (7 kB at 511 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.5.6/jackson-databind-5.5.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.5.6/jackson-databind-5.5.6.pom (2 kB at 315 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.1.5/jackson-databind-1.1.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.1.5/jackson-databind-1.1.5.pom (28 kB at 650 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.11.5/commons-lang3-3.11.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.11.5/commons-lang3-3.11.5.pom (15 kB at 502 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.19.9/commons-lang3-1.19.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.19.9/commons-lang3-1.19.9.pom (2 kB at 591 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.5.7/junit-jupiter-api-2.5.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.5.7/junit-jupiter-api-2.5.7.pom (22 kB at 879 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.3.4/spring-core-3.3.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.3.4/spring-core-3.3.4.pom (23 kB at 190 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.7.5/spring-core-6.7.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.7.5/spring-core-6.7.5.pom (29 kB at 625 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.13.4/jackson-databind-5.13.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.13.4/jackson-databind-5.13.4.pom (13 kB at 167 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.11.6/spring-core-6.11.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.11.6/spring-core-6.11.6.pom (14 kB at 104 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.9.4/commons-lang3-3.9.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.9.4/commons-lang3-3.9.4.pom (6 kB at 357 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.0.1/junit-jupiter-api-2.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.0.1/junit-jupiter-api-2.0.1.pom (16 kB at 418 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.0.5/junit-jupiter-api-5.0.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.0.5/junit-jupiter-api-5.0.5.pom (26 kB at 216 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.10.9/spring-core-3.10.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.10.9/spring-core-3.10.9.pom (15 kB at 228 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.4.6/commons-lang3-2.4.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.4.6/commons-lang3-2.4.6.pom (15 kB at 224 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.16.6/junit-jupiter-api-1.16.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.16.6/junit-jupiter-api-1.16.6.pom (29 kB at 799 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.12.6/junit-jupiter-api-2.12.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.12.6/junit-jupiter-api-2.12.6.pom (19 kB at 252 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.2.6/junit-jupiter-api-1.2.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.2.6/junit-jupiter-api-1.2.6.pom (29 kB at 719 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.2.3/commons-lang3-1.2.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.2.3/commons-lang3-1.2.3.pom (14 kB at 189 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.5.1/spring-core-3.5.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.5.1/spring-core-3.5.1.pom (10 kB at 384 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.1.8/junit-jupiter-api-5.1.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.1.8/junit-jupiter-api-5.1.8.pom (30 kB at 694 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.16.8/commons-lang3-2.16.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.16.8/commons-lang3-2.16.8.pom (27 kB at 670 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.2.6/spring-core-2.2.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.2.6/spring-core-2.2.6.pom (13 kB at 75 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.7.1/jackson-databind-1.7.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.7.1/jackson-databind-1.7.1.pom (20 kB at 661 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.8.7/junit-jupiter-api-6.8.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.8.7/junit-jupiter-api-6.8.7.pom (11 kB at 732 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.17.1/junit-jupiter-api-1.17.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.17.1/junit-jupiter-api-1.17.1.pom (20 kB at 490 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.8.6/commons-lang3-3.8.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.8.6/commons-lang3-3.8.6.pom (19 kB at 281 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.15.0/spring-core-5.15.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.15.0/spring-core-5.15.0.pom (4 kB at 323 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.11.5/junit-jupiter-api-5.11.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.11.5/junit-jupiter-api-5.11.5.pom (19 kB at 469 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/4.9.3/junit-jupiter-api-4.9.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/4.9.3/junit-jupiter-api-4.9.3.pom (27 kB at 804 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.0.3/spring-core-6.0.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.0.3/spring-core-6.0.3.pom (10 kB at 287 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.9.8/jackson-databind-5.9.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.9.8/jackson-databind-5.9.8.pom (17 kB at 422 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.12.5/junit-jupiter-api-1.12.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.12.5/junit-jupiter-api-1.12.5.pom (11 kB at 648 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.9.2/jackson-databind-5.9.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.9.2/jackson-databind-5.9.2.pom (24 kB at 188 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.0.5/commons-lang3-6.0.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.0.5/commons-lang3-6.0.5.pom (17 kB at 208 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.7.0/junit-jupiter-api-1.7.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.7.0/junit-jupiter-api-1.7.0.pom (28 kB at 848 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.6.9/jackson-databind-4.6.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.6.9/jackson-databind-4.6.9.pom (12 kB at 410 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.0.9/spring-core-1.0.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.0.9/spring-core-1.0.9.pom (17 kB at 750 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.9.1/jackson-databind-5.9.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.9.1/jackson-databind-5.9.1.pom (2 kB at 406 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.7.0/spring-core-3.7.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.7.0/spring-core-3.7.0.pom (8 kB at 753 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.3.4/spring-core-2.3.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.3.4/spring-core-2.3.4.pom (12 kB at 879 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.9.9/spring-core-6.9.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.9.9/spring-core-6.9.9.pom (20 kB at 677 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.15.2/jackson-databind-1.15.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.15.2/jackson-databind-1.15.2.pom (22 kB at 206 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.9.9/spring-core-1.9.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.9.9/spring-core-1.9.9.pom (19 kB at 107 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.6.7/spring-core-1.6.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.6.7/spring-core-1.6.7.pom (16 kB at 156 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.10.7/jackson-databind-5.10.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.10.7/jackson-databind-5.10.7.pom (29 kB at 407 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.17.1/spring-core-4.17.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.17.1/spring-core-4.17.1.pom (7 kB at 814 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.14.6/jackson-databind-1.14.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.14.6/jackson-databind-1.14.6.pom (27 kB at 264 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/6.9.3/jackson-databind-6.9.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/6.9.3/jackson-databind-6.9.3.pom (21 kB at 336 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.12.0/spring-core-2.12.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.12.0/spring-core-2.12.0.pom (11 kB at 674 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.13.7/jackson-databind-5.13.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.13.7/jackson-databind-5.13.7.pom (2 kB at 429 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.13.1/jackson-databind-5.13.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.13.1/jackson-databind-5.13.1.pom (24 kB at 850 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/4.15.3/commons-lang3-4.15.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/4.15.3/commons-lang3-4.15.3.pom (28 kB at 708 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.13.9/junit-jupiter-api-2.13.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.13.9/junit-jupiter-api-2.13.9.pom (23 kB at 667 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.10.4/junit-jupiter-api-2.10.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.10.4/junit-jupiter-api-2.10.4.pom (30 kB at 142 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.10.3/jackson-databind-1.10.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.10.3/jackson-databind-1.10.3.pom (11 kB at 571 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.10.9/commons-lang3-3.10.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.10.9/commons-lang3-3.10.9.pom (8 kB at 623 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.0.0/spring-core-6.0.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.0.0/spring-core-6.0.0.pom (10 kB at 285 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/3.3.1/jackson-databind-3.3.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/3.3.1/jackson-databind-3.3.1.pom (15 kB at 853 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.9.6/commons-lang3-6.9.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.9.6/commons-lang3-6.9.6.pom (22 kB at 732 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.13.9/commons-lang3-2.13.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.13.9/commons-lang3-2.13.9.pom (15 kB at 512 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.17.3/spring-core-6.17.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.17.3/spring-core-6.17.3.pom (14 kB at 247 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/4.4.4/junit-jupiter-api-4.4.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/4.4.4/junit-jupiter-api-4.4.4.pom (18 kB at 435 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.8.3/commons-lang3-1.8.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.8.3/commons-lang3-1.8.3.pom (20 kB at 427 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/3.11.2/jackson-databind-3.11.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/3.11.2/jackson-databind-3.11.2.pom (23 kB at 250 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.1.8/commons-lang3-6.1.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.1.8/commons-lang3-6.1.8.pom (23 kB at 518 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.6.4/spring-core-2.6.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.6.4/spring-core-2.6.4.pom (24 kB at 206 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.10.2/spring-core-5.10.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.10.2/spring-core-5.10.2.pom (20 kB at 344 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.13.2/junit-jupiter-api-3.13.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.13.2/junit-jupiter-api-3.13.2.pom (12 kB at 418 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.19.9/commons-lang3-6.19.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.19.9/commons-lang3-6.19.9.pom (11 kB at 626 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.20.1/spring-core-4.20.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.20.1/spring-core-4.20.1.pom (24 kB at 668 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.0.8/spring-core-1.0.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.0.8/spring-core-1.0.8.pom (18 kB at 408 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/6.11.3/jackson-databind-6.11.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/6.11.3/jackson-databind-6.11.3.pom (28 kB at 785 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.2/commons-lang3-3.16.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.2/commons-lang3-3.16.2.pom (30 kB at 171 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.18.2/jackson-databind-4.18.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.18.2/jackson-databind-4.18.2.pom (18 kB at 77 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.2.1/spring-core-4.2.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.2.1/spring-core-4.2.1.pom (26 kB at 665 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.6.3/spring-core-3.6.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.6.3/spring-core-3.6.3.pom (5 kB at 50 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.10.1/junit-jupiter-api-3.10.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.10.1/junit-jupiter-api-3.10.1.pom (5 kB at 207 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.1.5/spring-core-3.1.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.1.5/spring-core-3.1.5.pom (25 kB at 102 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.2.8/spring-core-3.2.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.2.8/spring-core-3.2.8.pom (23 kB at 705 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.14.8/spring-core-4.14.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.14.8/spring-core-4.14.8.pom (29 kB at 746 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.0.8/jackson-databind-2.0.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.0.8/jackson-databind-2.0.8.pom (24 kB at 603 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.15.9/junit-jupiter-api-2.15.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.15.9/junit-jupiter-api-2.15.9.pom (22 kB at 638 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.15.1/jackson-databind-4.15.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.15.1/jackson-databind-4.15.1.pom (10 kB at 506 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.4.4/commons-lang3-1.4.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.4.4/commons-lang3-1.4.4.pom (4 kB at 112 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.7.9/spring-core-3.7.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.7.9/spring-core-3.7.9.pom (1 kB at 217 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.12.1/spring-core-3.12.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.12.1/spring-core-3.12.1.pom (27 kB at 700 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.2.8/commons-lang3-2.2.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.2.8/commons-lang3-2.2.8.pom (18 kB at 332 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.10.0/jackson-databind-4.10.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.10.0/jackson-databind-4.10.0.pom (13 kB at 255 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.16.3/spring-core-2.16.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.16.3/spring-core-2.16.3.pom (7 kB at 166 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/5.11.8/commons-lang3-5.11.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/5.11.8/commons-lang3-5.11.8.pom (3 kB at 408 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.20.0/spring-core-5.20.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.20.0/spring-core-5.20.0.pom (14 kB at 172 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.8.2/junit-jupiter-api-6.8.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.8.2/junit-jupiter-api-6.8.2.pom (23 kB at 59 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.3.4/junit-jupiter-api-6.3.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/6.3.4/junit-jupiter-api-6.3.4.pom (16 kB at 557 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.16.7/jackson-databind-5.16.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.16.7/jackson-databind-5.16.7.pom (11 kB at 651 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.14.0/jackson-databind-2.14.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.14.0/jackson-databind-2.14.0.pom (6 kB at 680 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/5.6.4/commons-lang3-5.6.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/5.6.4/commons-lang3-5.6.4.pom (10 kB at 534 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.4.8/junit-jupiter-api-3.4.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.4.8/junit-jupiter-api-3.4.8.pom (28 kB at 597 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/3.13.4/jackson-databind-3.13.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/3.13.4/jackson-databind-3.13.4.pom (19 kB at 430 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/4.11.0/junit-jupiter-api-4.11.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/4.11.0/junit-jupiter-api-4.11.0.pom (1 kB at 631 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.18.8/junit-jupiter-api-1.18.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.18.8/junit-jupiter-api-1.18.8.pom (23 kB at 283 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.12.3/junit-jupiter-api-2.12.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.12.3/junit-jupiter-api-2.12.3.pom (16 kB at 98 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.14.1/junit-jupiter-api-3.14.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.14.1/junit-jupiter-api-3.14.1.pom (10 kB at 135 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.17.5/junit-jupiter-api-5.17.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.17.5/junit-jupiter-api-5.17.5.pom (10 kB at 265 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.17.2/spring-core-1.17.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.17.2/spring-core-1.17.2.pom (15 kB at 514 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.5.1/junit-jupiter-api-2.5.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.5.1/junit-jupiter-api-2.5.1.pom (4 kB at 559 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.4.9/spring-core-1.4.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/1.4.9/spring-core-1.4.9.pom (22 kB at 237 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.3.1/spring-core-3.3.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.3.1/spring-core-3.3.1.pom (13 kB at 706 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.18.2/jackson-databind-5.18.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.18.2/jackson-databind-5.18.2.pom (2 kB at 633 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.0.1/spring-core-6.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.0.1/spring-core-6.0.1.pom (19 kB at 792 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.20.4/spring-core-5.20.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.20.4/spring-core-5.20.4.pom (7 kB at 441 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.8.5/spring-core-4.8.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.8.5/spring-core-4.8.5.pom (29 kB at 740 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.9.2/commons-lang3-3.9.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.9.2/commons-lang3-3.9.2.pom (1 kB at 144 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.11.5/commons-lang3-2.11.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.11.5/commons-lang3-2.11.5.pom (26 kB at 624 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.14.7/spring-core-2.14.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.14.7/spring-core-2.14.7.pom (1 kB at 774 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/4.2.0/junit-jupiter-api-4.2.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/4.2.0/junit-jupiter-api-4.2.0.pom (1 kB at 514 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.19.1/junit-jupiter-api-1.19.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.19.1/junit-jupiter-api-1.19.1.pom (15 kB at 214 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/6.19.7/jackson-databind-6.19.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/6.19.7/jackson-databind-6.19.7.pom (16 kB at 222 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.9.3/junit-jupiter-api-3.9.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.9.3/junit-jupiter-api-3.9.3.pom (6 kB at 763 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.3.4/spring-core-3.3.4.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.3.4/spring-core-3.3.4.pom (22 kB at 849 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.1.0/junit-jupiter-api-2.1.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.1.0/junit-jupiter-api-2.1.0.pom (8 kB at 339 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.7.9/spring-core-2.7.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.7.9/spring-core-2.7.9.pom (2 kB at 340 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.8.8/jackson-databind-1.8.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.8.8/jackson-databind-1.8.8.pom (11 kB at 683 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.10.1/commons-lang3-1.10.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.10.1/commons-lang3-1.10.1.pom (8 kB at 346 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/6.2.7/jackson-databind-6.2.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/6.2.7/jackson-databind-6.2.7.pom (1 kB at 185 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.5.2/spring-core-5.5.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.5.2/spring-core-5.5.2.pom (23 kB at 401 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/4.16.1/commons-lang3-4.16.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/4.16.1/commons-lang3-4.16.1.pom (2 kB at 564 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.13.2/junit-jupiter-api-2.13.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/2.13.2/junit-jupiter-api-2.13.2.pom (10 kB at 855 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.1.8/commons-lang3-1.1.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.1.8/commons-lang3-1.1.8.pom (13 kB at 860 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/4.5.3/junit-jupiter-api-4.5.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/4.5.3/junit-jupiter-api-4.5.3.pom (16 kB at 501 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/3.0.8/jackson-databind-3.0.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/3.0.8/jackson-databind-3.0.8.pom (6 kB at 853 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.13.0/spring-core-5.13.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.13.0/spring-core-5.13.0.pom (30 kB at 506 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.17.9/commons-lang3-6.17.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.17.9/commons-lang3-6.17.9.pom (19 kB at 540 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.11.7/spring-core-6.11.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.11.7/spring-core-6.11.7.pom (16 kB at 784 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.16.2/commons-lang3-6.16.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/6.16.2/commons-lang3-6.16.2.pom (15 kB at 636 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.3.1/jackson-databind-2.3.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.3.1/jackson-databind-2.3.1.pom (1 kB at 634 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.4.2/spring-core-2.4.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/2.4.2/spring-core-2.4.2.pom (15 kB at 814 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.13.8/jackson-databind-5.13.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/5.13.8/jackson-databind-5.13.8.pom (19 kB at 400 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.8.8/spring-core-3.8.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.8.8/spring-core-3.8.8.pom (30 kB at 380 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.18.8/spring-core-5.18.8.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/5.18.8/spring-core-5.18.8.pom (3 kB at 676 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.14.6/spring-core-4.14.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/4.14.6/spring-core-4.14.6.pom (23 kB at 414 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.1.7/spring-core-6.1.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.1.7/spring-core-6.1.7.pom (29 kB at 772 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.8.7/junit-jupiter-api-5.8.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.8.7/junit-jupiter-api-5.8.7.pom (17 kB at 721 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.4.5/junit-jupiter-api-5.4.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.4.5/junit-jupiter-api-5.4.5.pom (18 kB at 560 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.11.6/junit-jupiter-api-3.11.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/3.11.6/junit-jupiter-api-3.11.6.pom (8 kB at 641 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.15.0/commons-lang3-2.15.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/2.15.0/commons-lang3-2.15.0.pom (12 kB at 706 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.4.9/spring-core-6.4.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.4.9/spring-core-6.4.9.pom (28 kB at 624 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.6.2/jackson-databind-1.6.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.6.2/jackson-databind-1.6.2.pom (27 kB at 867 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/6.2.6/jackson-databind-6.2.6.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/6.2.6/jackson-databind-6.2.6.pom (22 kB at 109 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.19.5/junit-jupiter-api-1.19.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/1.19.5/junit-jupiter-api-1.19.5.pom (7 kB at 671 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.11.7/jackson-databind-4.11.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.11.7/jackson-databind-4.11.7.pom (4 kB at 296 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.19.2/jackson-databind-4.19.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/4.19.2/jackson-databind-4.19.2.pom (15 kB at 225 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.20.7/commons-lang3-1.20.7.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/1.20.7/commons-lang3-1.20.7.pom (20 kB at 323 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.6.1/jackson-databind-2.6.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.6.1/jackson-databind-2.6.1.pom (23 kB at 666 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.18.3/jackson-databind-1.18.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/1.18.3/jackson-databind-1.18.3.pom (4 kB at 585 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.9/commons-lang3-3.16.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.9/commons-lang3-3.16.9.pom (1 kB at 160 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.6.9/spring-core-3.6.9.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/3.6.9/spring-core-3.6.9.pom (28 kB at 722 kB/s)
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.orders.InvoiceTest
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.157 s -- in com.example.orders.InvoiceTest
+[INFO] Running com.example.orders.CustomerTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.849 s -- in com.example.orders.CustomerTest
+[INFO] Running com.example.orders.OrderServiceTest
+[ERROR] Tests run: 24, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.412 s <<< FAILURE! -- in com.example.orders.OrderServiceTest
+[ERROR] com.example.orders.OrderServiceTest.shouldApplyDiscount -- Time elapsed: 0.031 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <90.00> but was: <100.00>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at com.example.orders.OrderServiceTest.shouldApplyDiscount(OrderServiceTest.java:57)
+[INFO] Running com.example.orders.TaxRuleTest
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.669 s -- in com.example.orders.TaxRuleTest
+[INFO] Running com.example.orders.RepositoryIT
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.746 s -- in com.example.orders.RepositoryIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   OrderServiceTest.shouldApplyDiscount:57 expected: <90.00> but was: <100.00>
+[INFO] 
+[ERROR] Tests run: 120, Failures: 1, Errors: 0, Skipped: 2
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  21.334 s
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project orders: There are test failures.

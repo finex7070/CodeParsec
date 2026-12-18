@@ -1,0 +1,9 @@
+description = "Application log: one Python traceback ending in a KeyError buried among 400 access lines"
+tool = "Bash"
+command = "docker logs api --since 1h"
+must_keep = [
+  "Unhandled error while processing request",
+  "Traceback (most recent call last):",
+  "KeyError: 'user_id'",
+]
+max_ratio = 0.3

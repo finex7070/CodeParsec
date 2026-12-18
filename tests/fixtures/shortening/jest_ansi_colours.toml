@@ -1,0 +1,13 @@
+description = "jest with ANSI colours: 85 PASS lines, one failing expectation with Expected/Received"
+tool = "Bash"
+command = "npm test -- --colors"
+must_keep = [
+  "FAIL  src/lib/price.test.ts",
+  "formatPrice › rounds half up",
+  "Expected: 42",
+  "Received: 41",
+  "src/lib/price.test.ts:13:31",
+  "Tests:       1 failed, 412 passed, 413 total",
+]
+must_not_keep = ["\u001b["]
+max_ratio = 0.35

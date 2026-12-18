@@ -1,0 +1,4 @@
+description = "Output of cat is what the model asked for word for word and is never shortened"
+tool = "Bash"
+command = "cat notes/build-history.txt"
+shortened = false

@@ -1,0 +1,11 @@
+description = "Successful build: 340 noise lines and a single CS8602 warning in the middle"
+tool = "Bash"
+command = "dotnet build -c Release"
+must_keep = [
+  'RegionCache.cs(88,13): warning CS8602: Dereference of a possibly null reference.',
+  "Build succeeded.",
+  "1 Warning(s)",
+  "0 Error(s)",
+]
+must_not_keep = ["Partial200.g.cs"]
+max_ratio = 0.35

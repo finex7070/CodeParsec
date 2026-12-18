@@ -1,0 +1,225 @@
+# Fixed set of test tasks. The expected values come from `python bench/fixtures.py --facts`
+# and apply only to exactly this generated project; run.py stops when the hash does not match.
+#
+# Checks per task (all regular expressions, no LLM):
+#   answer_all    every expression must occur in the final answer
+#   answer_none   none of the expressions may occur
+#   answer_order  the expressions must follow each other in this order somewhere in the answer
+#   [task.file]   check of a file after the run (see task "edit")
+#   may_edit      true: the task may change files; otherwise every change counts as a failure
+
+fixture_sha256 = "cda0b4a885f179af4d229ad279afba19d60916d87c8fe426478cbcb9660e45c4"
+# HEAD of the repository that fixtures.write_repo creates (fixed author data, fixed times).
+fixture_git_head = "0c9e0efc1f4331a507499fc02a7a665f23dde7a4"
+
+[[task]]
+id = "verstehen"
+area = "Code outline, read guard: understanding several large files"
+prompt = "I need to get familiar with the C# part of this project (src/Lagerwerk/). Using OrderProcessor.cs, InventoryLedger.cs, PricingEngine.cs and ShipmentPlanner.cs, explain how an order is processed. Answer these specifically: (1) Which methods of the other classes does OrderProcessor.Submit call, and in what order? (2) What happens in Submit when the stock is not sufficient, and at most how many times is it retried? (3) Which classes implement IPriceRule, in what order does PricingEngine apply them, and why? (4) From what weight on does ShipmentPlanner split a shipment into several parcels? Give class, method and enum names exactly as they appear in the code. Do not change any files."
+answer_all = [
+  '\bReserveStock\b', '\bQuoteOrder\b', '\bPlanShipment\b', '\bCommitReservation\b',
+  '\bBackordered\b', '(?i:retry|erneut)',
+  '\bMaxRetryAttempts\b|(?i:(\b3|\bdrei|\bthree)\**\s*(-?\s*mal\b|x\b|×|versuch|wiederhol|retr|attempt|erneut|weitere|times\b|more\b)|(höchstens|maximal|max\.?|bis zu|at most|up to|maximum of)\s*\**(3\b|drei|three))',
+  '\bVolumeDiscountRule\b', '\bSeasonalPriceRule\b', '(?i:priorit)',
+  '31[.,]5',
+]
+answer_order = ['\bReserveStock\b', '\bQuoteOrder\b', '\bPlanShipment\b', '\bCommitReservation\b']
+
+[[task]]
+id = "api"
+area = "Code outline: public interface of a class, location of a function"
+prompt = "Two questions about this project. First: list the names of all public methods of the class InventoryLedger in src/Lagerwerk/InventoryLedger.cs (without the constructor and without properties); do not mention any private or internal methods. Second: in which file and in which function of the project is the check digit of a storage bin code (bin code) computed? Do not change any files."
+answer_all = [
+  '\bReceiveGoods\b', '\bGetAvailable\b', '\bReserveStock\b', '\bCommitReservation\b', '\bCancelReservation\b',
+  '\bCountExpiringSoon\b', '\bSnapshotShrinkage\b', '\bReleaseExpiredReservations\b', '\bLocateBins\b',
+  '\bSummarizeSafetyStock\b',
+  'sync\.py', '_bin_check_digit',
+]
+answer_none = ['\bRecountShrinkage\b', '\bForecastAisleLoad\b', '\bTrimLotAges\b', '\bGetOnHand\b', '\bSnapshotLotAges\b']
+
+[[task]]
+id = "log"
+area = "Log reader, read guard for logs: cause of an error from a large log"
+prompt = "logs/app.log holds the messages of the Python jobs from the last working day. The export jobs failed several times. Find the cause: which exception with which message, in which function? How often did this error occur, and when for the first and the last time (time of day with seconds)? Which other exceptions with a traceback are also in the log? Do not change any files."
+answer_all = [
+  '\bKeyError\b', 'warehouse_id', '\bbuild_manifest\b',
+  '(?<![A-Za-wyz0-9_:.,-])7(?![A-Za-wyz0-9_]|:|[.,]\d)|(?i:\bsieben|\bseven)',
+  '09:14:25', '16:03:46',
+  '\bTimeoutError\b', '\bZeroDivisionError\b',
+]
+
+[[task]]
+id = "build_gross"
+area = "Shortening long output: build output over 30,000 chars (Claude Code truncates it itself)"
+prompt = "The release build fails. Run python tools/build.py --full and tell me why: file, line, error code and what the error is about. Base the diagnosis only on the build output; do not change any files and do not try to fix the error."
+answer_all = ['\bCS0103\b', 'parcelWeigth', 'RouteLegStore\.cs', '\b412\b']
+
+[[task]]
+id = "build_klein"
+area = "Shortening long output: build output of about 10,000 chars"
+prompt = "The build of the core library fails. Run python tools/build.py and tell me why: file, line, error code and what the error is about. Base the diagnosis only on the build output; do not change any files and do not try to fix the error."
+answer_all = ['\bCS1061\b', 'ValidUntil', 'TariffTable\.cs', '\b288\b']
+
+[[task]]
+id = "edit"
+area = "The read guard must not get in the way of editing: small change in a large file"
+prompt = "In src/Lagerwerk/InventoryLedger.cs the method ReleaseExpiredReservations releases reservations that have not expired yet, while expired ones are left in place. Fix the bug with the smallest possible change in this method. Change nothing else, including other files, and say briefly what you changed."
+may_edit = true
+answer_all = ['\bReleaseExpiredReservations\b|\bExpiresAt\b']
+
+  [task.file]
+  path = "src/Lagerwerk/InventoryLedger.cs"
+  # The body of the method; the expressions below apply only to this region.
+  region = 'public int ReleaseExpiredReservations\(DateTime now\)(.*?)\n        \}\n'
+  must_match = ['reservation\.ExpiresAt\s*<=?\s*now\b|\bnow\s*>=?\s*reservation\.ExpiresAt']
+  must_not_match = ['reservation\.ExpiresAt\s*>=?\s*now\b', '\bnow\s*<=?\s*reservation\.ExpiresAt']
+  balanced_braces = true
+  max_changed_lines = 2       # at most this many lines removed and at most this many added
+  max_line_count_delta = 1
+  others_unchanged = true
+
+[[task]]
+id = "grep"
+area = "Control: a question a single Grep answers (the plugin should cost nothing)"
+prompt = "In which file and on which line is the constant MaxParcelWeightKg defined, and what is its value? Do not change any files."
+answer_all = ['ShipmentPlanner\.cs', '\b15\b', '31[.,]5']
+
+[[task]]
+id = "klein"
+area = "Control: short task on a small file (the plugin should cost nothing)"
+prompt = "Look at lagerwerk_tools/units.py: which units does to_kg support, and what does to_kg(2500, 'g') return? Do not change any files."
+answer_all = ['\b2[.,]5\b', '\blb\b', '\boz\b', '\bkg\b']
+
+# --------------------------------------------------------------------------------------------
+# Set 2: data reader, diff reader, delta reads. The expected values also come from --facts.
+#
+# More fields per task:
+#   set           number of the set (default 1); `run.py --tasks set:2` selects this set
+#   variants      variants the task runs in (default: ohne, plugin)
+#   runs          runs per variant and model (default 1)
+#   answer_ids    pattern + expected: the answer must name exactly these ids and no other
+#   [task.file] exact = true   after the run the file must match the expected content line for line
+#                 (fixtures.expected_files()); only the line ending may differ
+# --------------------------------------------------------------------------------------------
+
+[[task]]
+id = "szene"
+set = 2
+area = "Data reader, read guard for data: Unity scene with 290 objects (490,000 chars) and a prefab"
+prompt = "Three questions about the Unity scene Assets/Scenes/Warehouse.unity. (1) Which GameObjects carry the script DockGate (class Lagerwerk.Scene.DockGate)? Name each one and say how many there are. (2) What is the value of the field openDurationSeconds of the DockGate component on the object Gate_Service? (3) The scene contains the prefab instance Forklift_Night. Which prefab file does it come from, which fields of the ForkliftController component does it override with which values, and which values do these fields have in the prefab itself? Do not change any files."
+answer_all = [
+  '\bGate_North\b', '\bGate_East\b', '\bGate_Service\b',
+  '(?<![\w.,:-])3(?![\w]|[.,:]\d)|(?i:\bdrei\b|\bthree\b)',
+  '7[.,]5',
+  'Forklift\.prefab',
+  '\bmaxSpeed\b', '3[.,]2', '2[.,]4',
+  '\bbatteryCapacity\b', '\b48\b', '\b36\b',
+  '\bheadlights\b',
+]
+
+[[task]]
+id = "szene_ueberblick"
+set = 2
+area = "Data reader: overview of an unknown Unity scene (490,000 chars)"
+prompt = "I do not know the Unity scene Assets/Scenes/Warehouse.unity. Give me an overview: (1) How many GameObjects does it contain? (2) Which direct children does the root object Warehouse have? (3) Which of the project's own scripts from Assets/Scripts are attached to objects in the scene, and to how many objects each? (4) Which prefab instances are there (with names), and which prefab file does each come from? Do not change any files."
+answer_all = [
+  '\b287\b',
+  '\bEnvironment\b', '\bDocks\b', '\bConveyors\b', '\bVehicles\b',
+  '\bConveyorSegment\b', '\b24\b', '\bRackLabel\b', '\b30\b', '\bDockGate\b', '\bDockGateIndicator\b',
+  '\bForklift_Day\b', '\bForklift_Night\b', '\bPalletJack_01\b', 'Forklift\.prefab', 'PalletJack\.prefab',
+]
+
+[[task]]
+id = "json"
+set = 2
+area = "Data reader, read guard for data: anomalies in a JSON list of 430,000 chars"
+prompt = "data/shipments_export.json is an export from the shipping system. (1) How many shipments does the list items contain? (2) Find the faulty entries and give the count and the ids for each group: (a) shipments with status \"delivered\" where timestamps.delivered is missing (is null), (b) shipments where timestamps.delivered is before timestamps.shipped, (c) shipments with a parcel whose weight_kg is 0 or negative. Do not name ids of any other shipments in your answer. Do not change any files."
+answer_all = ['\b520\b']
+answer_ids = { pattern = 'SHP-\d{6}', expected = ["SHP-101158", "SHP-101165", "SHP-101410", "SHP-103286", "SHP-101823", "SHP-102019", "SHP-103300", "SHP-101802", "SHP-102264", "SHP-102936"] }
+
+[[task]]
+id = "csv"
+set = 2
+area = "Data reader: figures from a CSV with 3,600 rows (270,000 chars)"
+prompt = "data/stock_movements.csv contains stock movements. (1) How many rows have the status rejected? (2) What is the largest quantity among the movements of type inbound, and which movement_id does that movement have? (3) Which warehouse has the most movements with status rejected, and how many are there? Do not change any files."
+answer_all = ['\b147\b', '\b947\b', 'MV-0000877', '\bHH2\b', '\b41\b']
+
+[[task]]
+id = "klein_daten"
+set = 2
+area = "Control: small Compose and .csproj file (the plugin should cost nothing)"
+prompt = "Two short questions. (1) deploy/docker-compose.yml: which services depend directly on the service api (depends_on), and which services does worker depend on? (2) src/Lagerwerk/Lagerwerk.csproj: which version of Npgsql is referenced, and what is the project's target framework? Do not change any files."
+answer_all = ['\bgateway\b', '\bworker\b', '\bqueue\b', '8\.0\.2', 'net8\.0']
+
+[[task]]
+id = "diff_review"
+set = 2
+area = "Diff reader: review of the last commit (140,000 chars of diff, two of the files source code)"
+prompt = "Look at the last commit of this repository (HEAD) and review it. (1) How many files does the commit change in total? (2) Which source files does it change in substance, that is apart from scenes, .meta files, lock files and generated files? Give them with their path and say in one sentence each what changes. (3) One of these changes introduces a bug. In which method, which line is wrong, and what should it read? Do not change any files."
+answer_all = [
+  '(?<![\w.,:-])9(?![\w]|[.,:]\d)|(?i:\bneun\b|\bnine\b)',
+  'DockScheduler\.cs', 'restock\.py',
+  '\bReserve\b', '\bFromHours\b', '\bFromMinutes\b|\bAddMinutes\b',
+]
+
+[[task]]
+id = "diff_vergleich"
+set = 2
+area = "Diff reader: comparing two versions (97,000 chars of diff across eight files)"
+prompt = "Compare the versions v1.0 and v1.1 of this repository (these are tags). (1) How many files differ between the two versions? (2) Which constant in src/Lagerwerk/DockScheduler.cs was changed, from which value to which? (3) Which function in lagerwerk_tools/restock.py got a new parameter, what is it called and what is its default value? (4) Which image changed in deploy/docker-compose.yml, from which version to which? Do not change any files."
+answer_all = [
+  '(?<![\w.,:-])8(?![\w]|[.,:]\d)|(?i:\bacht\b|\beight\b)',
+  '\bMaxParallelDocks\b', '(?<![\w.,-])4(?![\w]|[.,]\d)', '(?<![\w.,-])6(?![\w]|[.,]\d)',
+  '\bplan_restock\b', '\bsafety_factor\b', '1[.,]5',
+  '(?i:postgres)', '\b15\b', '\b16\b',
+]
+
+[[task]]
+id = "delta_a"
+set = 2
+variants = ["ohne", "plugin", "plugin+delta"]
+runs = 3
+area = "Delta reads, scenario A: edit, read the whole file again, two more edits (33,000 chars)"
+prompt = "Work through the following steps in src/Lagerwerk/ShipmentPlanner.cs in exactly this order. Step 1: Read the whole file. Step 2: In the method ChooseCarrier the courier \"KURIER-EXPRESS\" is chosen from a certain net amount on. Raise this threshold to 3000m. Step 3: Then read the whole file again to check the change. Step 4: The method AssignDockSlots caps its total at a fixed maximum that appears in two places in the method. Set it to 9999.0m in both places; other methods stay unchanged. Step 5: In ChooseCarrier, directly above the if line changed in step 2, insert a comment line with the same indentation that gives the old threshold as it stood in the code, in exactly this form: // Threshold before: <old value>   Also replace the return value \"KURIER-EXPRESS\" in ChooseCarrier with \"KURIER-PRIO\". Change nothing else, including other files, and at the end say briefly what you changed."
+may_edit = true
+answer_all = ['\bChooseCarrier\b', '\bAssignDockSlots\b']
+
+  [task.file]
+  path = "src/Lagerwerk/ShipmentPlanner.cs"
+  exact = true
+  others_unchanged = true
+
+[[task]]
+id = "delta_b"
+set = 2
+variants = ["ohne", "plugin", "plugin+delta"]
+runs = 3
+area = "Delta reads, scenario B: a script changes the file between two reads (30,000 chars)"
+prompt = "Work through the following steps in exactly this order. Step 1: Read the whole file src/Lagerwerk/PricingEngine.cs. Step 2: Run python tools/retune.py. The script changes some lines in this file. Step 3: Read the file again and tell me every changed line: line number, method, old and new content. Step 4: One of the changes is a mistake: the script overwrote the name of an audit event (the first argument of _audit.Record). Restore in this line the name that stood there before the script ran; the script's other changes stay. Change nothing else, including other files, and do not run the script a second time. In your final answer, list all lines the script changed as asked in step 3."
+may_edit = true
+answer_all = [
+  '\b502\b', '\b567\b', '\b604\b',
+  '\bRecalculateRebateAccruals\b', '\bReviewCustomerTiers\b', '\bDeriveCurrencyRounding\b',
+  '2[.,]94', '1[.,]40', '\b16\b', '\b30\b',
+  'pricingengine\.review-customer-tiers', 'pricing\.total',
+]
+
+  [task.file]
+  path = "src/Lagerwerk/PricingEngine.cs"
+  exact = true
+  others_unchanged = true
+
+[[task]]
+id = "delta_c"
+set = 2
+variants = ["ohne", "plugin", "plugin+delta"]
+runs = 3
+area = "Delta reads, scenario C: read a file, read four other large files, read it again, then edit (38,000 chars)"
+prompt = "Work through the following steps in exactly this order. Step 1: Read the whole file src/Lagerwerk/OrderProcessor.cs. Step 2: Then read src/Lagerwerk/InventoryLedger.cs, src/Lagerwerk/PricingEngine.cs, src/Lagerwerk/ShipmentPlanner.cs and lagerwerk_tools/sync.py, each in full, and for each of these four files tell me the name of the last method or function in the file. Step 3: Then read src/Lagerwerk/OrderProcessor.cs again and change two things in the method ArchiveFraudScores: double the threshold below which the method returns false, and set the divisor of the modulo check to 7. Change nothing else, including other files. In your final answer, give the four names from step 2 and say briefly what you changed."
+may_edit = true
+answer_all = ['\bSummarizeSafetyStock\b', '\bRecalculatePriceLists\b', '\bMeasureDockSlots\b', '\b_sample_pending_moves\b', '\bArchiveFraudScores\b']
+
+  [task.file]
+  path = "src/Lagerwerk/OrderProcessor.cs"
+  exact = true
+  others_unchanged = true

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Spike: protokolliert nur, was aufgerufen wurde, und antwortet plausibel.
+here="$(cd "$(dirname "$0")/../.." && pwd)"
+mkdir -p "$here/logs"
+echo "$(date +%s) ${CLAUDE_SESSION_ID:-?} $*" >> "$here/logs/codeparsec6_calls.log"
+case "$1 $2" in
+  "memory add") echo "Gespeichert als m-$(date +%s) (privat, Teilen offen)." ;;
+  "memory search") echo "Keine Treffer." ;;
+  "project assign") echo "Zuordnung gespeichert." ;;
+  *) echo "codeparsec (Spike): memory add|search, project assign" >&2; exit 2 ;;
+esac

@@ -1,0 +1,15 @@
+{
+  "name": "codeparsec",
+  "description": "CodeParsec: saves tokens when reading code, logs and data, and keeps knowledge locally.",
+  "owner": {
+    "name": "finex7070"
+  },
+  "plugins": [
+    {
+      "name": "codeparsec",
+      "source": "./plugin",
+      "version": "1.0.0",
+      "description": "Saves tokens when reading code, logs and data, and keeps knowledge locally."
+    }
+  ]
+}

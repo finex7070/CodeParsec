@@ -1,0 +1,1083 @@
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/137 - 200 2739 application/json 1.4636ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/364 - 200 7764 application/json 23.8494ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/665 - 200 2336 application/json 13.7120ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/193 - 200 2895 application/json 85.8304ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/270 - 200 114 application/json 80.5448ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/377 - 200 343 application/json 49.9405ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/384 - 200 7340 application/json 13.2477ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/284 - 200 3203 application/json 16.6614ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/486 - 200 6936 application/json 78.3653ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/563 - 200 4253 application/json 88.8073ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/142 - 200 5691 application/json 1.7496ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/337 - 200 949 application/json 23.6924ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/652 - 200 1016 application/json 22.7032ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/703 - 200 5830 application/json 63.5283ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/621 - 200 1889 application/json 68.6950ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/64 - 200 8412 application/json 55.1361ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/947 - 200 4362 application/json 48.2928ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/940 - 200 3155 application/json 45.9579ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/740 - 200 1524 application/json 35.6215ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/494 - 200 1415 application/json 35.4397ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/257 - 200 1751 application/json 1.5205ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/993 - 200 6541 application/json 80.1137ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/810 - 200 8535 application/json 26.9476ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/148 - 200 3267 application/json 75.5788ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/598 - 200 5886 application/json 41.4860ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/66 - 200 5110 application/json 49.6164ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/176 - 200 4218 application/json 57.5588ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/362 - 200 2063 application/json 86.7692ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/548 - 200 1056 application/json 35.1764ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/352 - 200 6787 application/json 37.9011ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/607 - 200 6297 application/json 20.7532ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/35 - 200 6104 application/json 90.9606ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/430 - 200 1188 application/json 84.6140ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/337 - 200 6232 application/json 14.6331ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/912 - 200 3984 application/json 20.7585ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/802 - 200 3914 application/json 45.1231ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/843 - 200 7750 application/json 73.8981ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/226 - 200 5188 application/json 31.3035ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/614 - 200 5573 application/json 49.3935ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/509 - 200 3515 application/json 88.3562ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/935 - 200 434 application/json 32.5454ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/432 - 200 5510 application/json 46.5124ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/632 - 200 4345 application/json 44.8028ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/589 - 200 5461 application/json 52.3569ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/729 - 200 6171 application/json 18.5554ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/575 - 200 2053 application/json 56.3570ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/456 - 200 7181 application/json 65.6220ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/161 - 200 5609 application/json 63.2881ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/871 - 200 8654 application/json 35.6507ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/154 - 200 8888 application/json 26.9298ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/372 - 200 5244 application/json 1.2895ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/669 - 200 3383 application/json 28.8838ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/378 - 200 2771 application/json 72.9391ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/308 - 200 2135 application/json 21.2718ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/109 - 200 3635 application/json 34.4073ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/590 - 200 8477 application/json 36.8061ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/155 - 200 788 application/json 12.9455ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/300 - 200 2776 application/json 5.4072ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/240 - 200 1764 application/json 85.4847ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/528 - 200 719 application/json 72.2549ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/718 - 200 3399 application/json 75.2894ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/697 - 200 8772 application/json 48.8398ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/435 - 200 1711 application/json 71.9567ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/166 - 200 8821 application/json 59.4328ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/151 - 200 8747 application/json 67.7338ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/34 - 200 6930 application/json 62.5759ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/849 - 200 4009 application/json 22.7316ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/11 - 200 4216 application/json 13.5240ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/114 - 200 5199 application/json 46.2875ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/441 - 200 7660 application/json 87.4388ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/201 - 200 5038 application/json 64.2083ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/739 - 200 6044 application/json 3.5996ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/786 - 200 8374 application/json 79.7608ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/476 - 200 3311 application/json 12.4181ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/9 - 200 5943 application/json 1.8137ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/23 - 200 3983 application/json 86.3502ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/953 - 200 7232 application/json 7.7102ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/557 - 200 4209 application/json 59.9117ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/786 - 200 4440 application/json 40.8695ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/234 - 200 550 application/json 79.4603ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/115 - 200 4454 application/json 10.4154ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/620 - 200 1999 application/json 81.1099ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/433 - 200 663 application/json 12.1967ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/907 - 200 6705 application/json 58.9436ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/20 - 200 766 application/json 53.9928ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/717 - 200 5234 application/json 8.6885ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/700 - 200 1439 application/json 20.4613ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/670 - 200 864 application/json 32.4303ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/664 - 200 779 application/json 22.1634ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/875 - 200 2023 application/json 9.4478ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/932 - 200 5025 application/json 6.5360ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/974 - 200 8714 application/json 54.5965ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/439 - 200 4485 application/json 36.6954ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/454 - 200 1259 application/json 53.2355ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/393 - 200 8505 application/json 1.2144ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/280 - 200 4975 application/json 33.3966ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/560 - 200 7453 application/json 65.4119ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/49 - 200 4855 application/json 13.6015ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/60 - 200 6247 application/json 34.6861ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/602 - 200 616 application/json 7.9878ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/322 - 200 3857 application/json 88.2404ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling POST /api/checkout
+      System.TimeoutException: The operation has timed out after 00:00:30.
+         at Shop.Infrastructure.Payments.PspClient.AuthorizeAsync(PaymentRequest request) in C:\work\shop\src\Infrastructure\Payments\PspClient.cs:line 142
+         at Shop.Core.Checkout.CheckoutService.PlaceOrderAsync(Order order) in C:\work\shop\src\Core\Checkout\CheckoutService.cs:line 77
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/418 - 200 3636 application/json 71.1187ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/161 - 200 209 application/json 14.8712ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/850 - 200 2030 application/json 40.6049ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/600 - 200 8083 application/json 89.7354ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/624 - 200 5373 application/json 78.9920ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/46 - 200 5598 application/json 10.1339ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/234 - 200 3657 application/json 65.3070ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/589 - 200 1375 application/json 17.6001ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/648 - 200 7196 application/json 24.2083ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/160 - 200 3392 application/json 29.4288ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/10 - 200 7484 application/json 26.7331ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/492 - 200 5103 application/json 90.1028ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/407 - 200 6792 application/json 16.6900ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/405 - 200 7128 application/json 85.1421ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/706 - 200 2453 application/json 54.4565ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/520 - 200 1200 application/json 53.6197ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/104 - 200 4436 application/json 72.1950ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/593 - 200 7487 application/json 35.6569ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/542 - 200 4425 application/json 35.5137ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/717 - 200 3894 application/json 69.4869ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/546 - 200 8282 application/json 77.5852ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/728 - 200 2176 application/json 29.7903ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/880 - 200 7285 application/json 6.7758ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/149 - 200 6378 application/json 69.3671ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/698 - 200 4802 application/json 45.4961ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/626 - 200 2897 application/json 56.2435ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/261 - 200 7138 application/json 89.2384ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/873 - 200 2180 application/json 14.9694ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/70 - 200 7078 application/json 59.9598ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/214 - 200 981 application/json 69.8583ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/530 - 200 6910 application/json 11.3578ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/391 - 200 8186 application/json 4.7079ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/482 - 200 7739 application/json 47.2425ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/8 - 200 8865 application/json 58.7120ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/383 - 200 4466 application/json 30.1628ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/113 - 200 8087 application/json 5.8890ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/314 - 200 1420 application/json 87.4352ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/205 - 200 227 application/json 2.8714ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/624 - 200 4134 application/json 82.4323ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/700 - 200 5574 application/json 25.2013ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/452 - 200 6143 application/json 66.8209ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/891 - 200 485 application/json 65.4767ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/95 - 200 4545 application/json 87.9269ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/512 - 200 161 application/json 25.4065ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/127 - 200 2046 application/json 56.6113ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/334 - 200 6726 application/json 67.1302ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/867 - 200 2170 application/json 39.2851ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/708 - 200 3745 application/json 35.7891ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/465 - 200 4304 application/json 34.2573ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/919 - 200 3435 application/json 54.2681ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/24 - 200 1432 application/json 77.6217ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/96 - 200 2674 application/json 57.1191ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/828 - 200 7551 application/json 52.4410ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/834 - 200 8875 application/json 81.3290ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/227 - 200 3418 application/json 57.5695ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/513 - 200 2751 application/json 37.5628ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/923 - 200 438 application/json 44.3244ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/665 - 200 7765 application/json 72.4637ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/228 - 200 8107 application/json 17.1357ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/926 - 200 4538 application/json 50.1372ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/354 - 200 4327 application/json 19.3771ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/256 - 200 932 application/json 40.5961ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/964 - 200 5327 application/json 63.1396ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/682 - 200 1716 application/json 39.4409ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/151 - 200 3554 application/json 38.8013ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/487 - 200 2345 application/json 36.8359ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/132 - 200 5156 application/json 44.6903ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/773 - 200 8580 application/json 6.6859ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/841 - 200 5948 application/json 40.2782ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/956 - 200 4527 application/json 44.1487ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/334 - 200 3395 application/json 88.1426ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/832 - 200 4555 application/json 49.6039ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/677 - 200 2984 application/json 89.3396ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/799 - 200 8995 application/json 67.3305ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/239 - 200 1865 application/json 38.1431ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/477 - 200 5000 application/json 79.9504ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/338 - 200 943 application/json 72.3530ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/776 - 200 5668 application/json 53.2759ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/316 - 200 627 application/json 36.1643ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/70 - 200 3970 application/json 13.4938ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/971 - 200 6574 application/json 85.2229ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/775 - 200 1427 application/json 76.6366ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/419 - 200 8931 application/json 45.1359ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/759 - 200 3966 application/json 60.6769ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/322 - 200 1312 application/json 30.5737ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/657 - 200 2031 application/json 74.4717ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/172 - 200 4533 application/json 1.9927ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/831 - 200 3929 application/json 52.8632ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/573 - 200 7196 application/json 45.1786ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/615 - 200 3061 application/json 46.3586ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/332 - 200 1069 application/json 90.1860ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/893 - 200 1006 application/json 55.5501ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/964 - 200 8993 application/json 79.6998ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/402 - 200 1246 application/json 7.9873ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/262 - 200 8798 application/json 82.7141ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/186 - 200 2682 application/json 21.9148ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/278 - 200 7571 application/json 37.8743ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/822 - 200 7712 application/json 81.4850ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/655 - 200 6145 application/json 39.9210ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/280 - 200 6166 application/json 11.2371ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/221 - 200 8170 application/json 48.3776ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/798 - 200 8964 application/json 57.8095ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/175 - 200 7107 application/json 65.3357ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/362 - 200 6905 application/json 40.4565ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/856 - 200 8853 application/json 14.6295ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/220 - 200 8358 application/json 12.5764ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/820 - 200 1071 application/json 33.9341ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/490 - 200 6075 application/json 86.1297ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/97 - 200 6377 application/json 66.2715ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/831 - 200 4458 application/json 83.8588ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/807 - 200 3550 application/json 10.4102ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/603 - 200 4259 application/json 68.1435ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/282 - 200 7103 application/json 46.7371ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/38 - 200 5558 application/json 6.2440ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/85 - 200 5867 application/json 25.1513ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/575 - 200 370 application/json 86.5776ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/699 - 200 8082 application/json 36.6083ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/236 - 200 5881 application/json 6.1444ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/324 - 200 5616 application/json 24.5898ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/760 - 200 3800 application/json 63.1253ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/333 - 200 8089 application/json 82.4516ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/570 - 200 8993 application/json 22.5140ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/891 - 200 357 application/json 39.8154ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/650 - 200 2400 application/json 19.2244ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/640 - 200 1841 application/json 81.8736ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/916 - 200 2951 application/json 11.7731ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/931 - 200 3834 application/json 25.4215ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/58 - 200 602 application/json 27.4940ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/600 - 200 5843 application/json 37.2309ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/348 - 200 3547 application/json 44.6508ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/312 - 200 739 application/json 74.2964ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/658 - 200 1417 application/json 49.6934ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/234 - 200 1070 application/json 5.6880ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/573 - 200 3226 application/json 21.9266ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/941 - 200 5278 application/json 68.7250ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/396 - 200 720 application/json 41.4534ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/557 - 200 6780 application/json 71.7193ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/887 - 200 4093 application/json 45.2309ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/300 - 200 5420 application/json 52.5591ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/938 - 200 6706 application/json 48.1841ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/661 - 200 7183 application/json 76.5293ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/399 - 200 844 application/json 1.2031ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/206 - 200 1370 application/json 29.9319ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/273 - 200 3693 application/json 66.9686ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/136 - 200 8122 application/json 8.6625ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/728 - 200 1576 application/json 57.7206ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/606 - 200 7536 application/json 25.9551ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/857 - 200 3356 application/json 72.7741ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/93 - 200 6742 application/json 84.6670ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/57 - 200 769 application/json 21.6178ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling POST /api/checkout
+      System.TimeoutException: The operation has timed out after 00:00:30.
+         at Shop.Infrastructure.Payments.PspClient.AuthorizeAsync(PaymentRequest request) in C:\work\shop\src\Infrastructure\Payments\PspClient.cs:line 142
+         at Shop.Core.Checkout.CheckoutService.PlaceOrderAsync(Order order) in C:\work\shop\src\Core\Checkout\CheckoutService.cs:line 77
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/799 - 200 2171 application/json 53.7835ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/750 - 200 4069 application/json 71.2715ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/725 - 200 2133 application/json 12.5654ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/221 - 200 8782 application/json 36.4919ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/333 - 200 5756 application/json 67.9663ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/828 - 200 8434 application/json 31.2299ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/915 - 200 3600 application/json 35.4763ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/646 - 200 2168 application/json 11.2536ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/767 - 200 1393 application/json 76.8134ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/390 - 200 8857 application/json 89.6106ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/568 - 200 847 application/json 33.2138ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/514 - 200 1537 application/json 68.3783ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/103 - 200 6308 application/json 56.6766ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/705 - 200 5331 application/json 5.8753ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/416 - 200 6379 application/json 89.6235ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/239 - 200 4931 application/json 10.9316ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/297 - 200 3390 application/json 7.7741ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/883 - 200 1102 application/json 35.1742ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/620 - 200 6068 application/json 39.1479ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/230 - 200 6668 application/json 2.2951ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/447 - 200 5401 application/json 67.2800ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/669 - 200 3405 application/json 46.1565ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/730 - 200 6361 application/json 26.1581ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/279 - 200 1446 application/json 46.5755ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/256 - 200 8061 application/json 26.4697ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/815 - 200 8675 application/json 13.2367ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/940 - 200 5956 application/json 76.9886ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/671 - 200 281 application/json 61.2589ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/572 - 200 413 application/json 35.1574ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/836 - 200 4611 application/json 10.7915ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/366 - 200 315 application/json 87.1930ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/189 - 200 3609 application/json 22.7777ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/520 - 200 6413 application/json 57.7832ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/907 - 200 6718 application/json 1.8025ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/662 - 200 742 application/json 45.6207ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/549 - 200 3803 application/json 36.5149ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/79 - 200 4380 application/json 84.7480ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/918 - 200 7735 application/json 85.4618ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/951 - 200 7903 application/json 32.5096ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/599 - 200 1114 application/json 36.6794ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/408 - 200 2173 application/json 41.5552ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/41 - 200 4192 application/json 23.5316ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/886 - 200 3826 application/json 17.4864ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/824 - 200 1040 application/json 5.7184ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/828 - 200 6978 application/json 17.4893ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/630 - 200 2994 application/json 22.4254ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/125 - 200 1471 application/json 60.5640ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/597 - 200 1226 application/json 70.4209ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/207 - 200 7468 application/json 21.7048ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/361 - 200 5981 application/json 50.2137ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/21 - 200 2976 application/json 40.3855ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/254 - 200 266 application/json 32.9870ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/161 - 200 4286 application/json 12.9580ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/531 - 200 7859 application/json 44.4678ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/115 - 200 284 application/json 74.4339ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/125 - 200 4669 application/json 62.4653ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/92 - 200 1332 application/json 18.9482ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/224 - 200 7199 application/json 12.1523ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/157 - 200 4009 application/json 43.4768ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/266 - 200 2827 application/json 14.6239ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/556 - 200 1720 application/json 82.7131ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/398 - 200 786 application/json 46.5883ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/659 - 200 4480 application/json 70.3633ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/982 - 200 4633 application/json 6.5190ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/368 - 200 8253 application/json 26.3781ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/453 - 200 7551 application/json 58.3094ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/936 - 200 6568 application/json 25.9329ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/326 - 200 8429 application/json 47.4341ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/710 - 200 6200 application/json 70.9121ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/452 - 200 2576 application/json 47.9971ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/258 - 200 8255 application/json 34.6240ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/46 - 200 8192 application/json 80.9099ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/959 - 200 2459 application/json 22.1508ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/834 - 200 8168 application/json 81.4181ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/772 - 200 5689 application/json 75.1084ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/452 - 200 1519 application/json 44.7046ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/591 - 200 1019 application/json 75.7624ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/209 - 200 1334 application/json 28.8440ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/599 - 200 7278 application/json 60.5183ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/451 - 200 5165 application/json 73.1331ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/354 - 200 4814 application/json 41.8941ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/746 - 200 1266 application/json 6.9817ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/167 - 200 8481 application/json 61.5042ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/157 - 200 1681 application/json 53.8227ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/147 - 200 6482 application/json 29.8428ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/350 - 200 618 application/json 45.5816ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/395 - 200 8004 application/json 21.2872ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/506 - 200 6678 application/json 41.8380ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/443 - 200 6168 application/json 88.8292ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/593 - 200 5413 application/json 8.2570ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/924 - 200 6082 application/json 25.7332ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/777 - 200 1029 application/json 1.9507ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/609 - 200 578 application/json 1.5254ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/866 - 200 7297 application/json 24.4462ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/763 - 200 6780 application/json 47.2661ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/414 - 200 8921 application/json 73.4282ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/359 - 200 5578 application/json 48.2432ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/95 - 200 6506 application/json 13.1018ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/913 - 200 3409 application/json 31.4959ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/420 - 200 2346 application/json 7.8264ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/482 - 200 8213 application/json 39.8272ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/735 - 200 2843 application/json 29.5298ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/380 - 200 3393 application/json 6.1512ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/461 - 200 1517 application/json 49.5525ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/236 - 200 7575 application/json 33.7202ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/600 - 200 4626 application/json 29.2911ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/172 - 200 8897 application/json 39.3294ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/888 - 200 4066 application/json 2.2358ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/663 - 200 7399 application/json 89.1123ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/839 - 200 7371 application/json 26.3703ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/772 - 200 7407 application/json 74.4138ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/843 - 200 1212 application/json 43.9435ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/69 - 200 2175 application/json 10.2258ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/519 - 200 5672 application/json 50.4652ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/945 - 200 8675 application/json 53.2721ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/10 - 200 4515 application/json 54.7853ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/79 - 200 5622 application/json 72.3544ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/220 - 200 3357 application/json 5.1808ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/844 - 200 6459 application/json 34.9525ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/573 - 200 7402 application/json 43.5555ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/177 - 200 5575 application/json 5.9012ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/104 - 200 1671 application/json 56.9516ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/206 - 200 6441 application/json 68.5908ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/519 - 200 5712 application/json 69.1252ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/691 - 200 8101 application/json 61.4914ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/35 - 200 6349 application/json 18.2837ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/41 - 200 4299 application/json 36.6181ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/493 - 200 6915 application/json 12.2952ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/541 - 200 6508 application/json 24.8687ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/897 - 200 8219 application/json 57.9332ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/584 - 200 2698 application/json 90.7428ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/20 - 200 4854 application/json 3.7335ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/558 - 200 8470 application/json 74.4344ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/416 - 200 7813 application/json 56.9841ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/483 - 200 5560 application/json 66.8218ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/701 - 200 5557 application/json 80.5237ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/234 - 200 6868 application/json 21.1095ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/846 - 200 753 application/json 6.9605ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/718 - 200 1713 application/json 52.6540ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/761 - 200 1926 application/json 23.5631ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling POST /api/checkout
+      System.TimeoutException: The operation has timed out after 00:00:30.
+         at Shop.Infrastructure.Payments.PspClient.AuthorizeAsync(PaymentRequest request) in C:\work\shop\src\Infrastructure\Payments\PspClient.cs:line 142
+         at Shop.Core.Checkout.CheckoutService.PlaceOrderAsync(Order order) in C:\work\shop\src\Core\Checkout\CheckoutService.cs:line 77
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/955 - 200 1524 application/json 62.8758ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/479 - 200 1529 application/json 26.3927ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/348 - 200 5550 application/json 74.4220ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/744 - 200 1109 application/json 19.5191ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/933 - 200 4897 application/json 40.2267ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/333 - 200 1320 application/json 21.5102ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/208 - 200 8853 application/json 18.7255ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/355 - 200 6112 application/json 42.2921ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/434 - 200 4462 application/json 23.3586ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/996 - 200 1053 application/json 6.1675ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/117 - 200 2046 application/json 57.3789ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/279 - 200 1913 application/json 49.9344ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/845 - 200 2192 application/json 23.5785ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/575 - 200 5926 application/json 28.1384ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/684 - 200 2431 application/json 89.3625ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/572 - 200 4674 application/json 71.8383ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/759 - 200 8059 application/json 64.7358ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/316 - 200 7036 application/json 57.9714ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/817 - 200 8057 application/json 63.1400ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/997 - 200 3364 application/json 40.1171ms
+fail: Shop.Api.Middleware.ErrorHandler[0]
+      Unhandled exception while handling GET /api/cart
+      System.NullReferenceException: Object reference not set to an instance of an object.
+         at Shop.Core.Cart.CartService.GetTotal(Guid cartId) in C:\work\shop\src\Core\Cart\CartService.cs:line 88
+         at Shop.Api.Controllers.CartController.Get(Guid id) in C:\work\shop\src\Api\Controllers\CartController.cs:line 31
+         at lambda_method12(Closure, Object, Object[])
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/188 - 200 7689 application/json 65.4160ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/690 - 200 7673 application/json 82.6377ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/210 - 200 3705 application/json 33.4432ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/777 - 200 1587 application/json 9.4257ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/803 - 200 6823 application/json 60.5666ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/76 - 200 897 application/json 61.2950ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/2 - 200 8344 application/json 71.1741ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/915 - 200 7731 application/json 33.1192ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://localhost:5000/api/products/744 - 200 3695 application/json 27.7810ms

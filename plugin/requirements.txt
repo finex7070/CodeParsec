@@ -1,0 +1,12 @@
+# Third-party packages of the engine. The bootstrap installs them into the engine's own environment.
+tree-sitter>=0.25,<0.28
+tree-sitter-c-sharp>=0.23
+tree-sitter-php>=0.23
+tree-sitter-python>=0.23
+tree-sitter-java>=0.23
+tree-sitter-go>=0.23
+tree-sitter-typescript>=0.23
+tree-sitter-cpp>=0.23
+PyYAML>=6
+Pillow>=11
+pypdfium2>=4.30

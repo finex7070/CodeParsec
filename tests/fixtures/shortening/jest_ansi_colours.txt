@@ -1,0 +1,105 @@
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent00.test.tsx[0m (6.492 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent01.test.tsx[0m (8.445 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent02.test.tsx[0m (5.694 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent03.test.tsx[0m (1.233 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent04.test.tsx[0m (5.529 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent05.test.tsx[0m (2.832 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent06.test.tsx[0m (8.822 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent07.test.tsx[0m (6.442 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent08.test.tsx[0m (8.177 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent09.test.tsx[0m (4.490 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent10.test.tsx[0m (4.824 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent11.test.tsx[0m (8.645 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent12.test.tsx[0m (5.280 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent13.test.tsx[0m (9.311 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent14.test.tsx[0m (5.543 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent15.test.tsx[0m (7.102 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent16.test.tsx[0m (3.328 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent17.test.tsx[0m (5.315 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent18.test.tsx[0m (9.781 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent19.test.tsx[0m (9.517 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent20.test.tsx[0m (5.738 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent21.test.tsx[0m (2.802 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent22.test.tsx[0m (2.781 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent23.test.tsx[0m (2.894 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent24.test.tsx[0m (8.793 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent25.test.tsx[0m (9.983 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent26.test.tsx[0m (3.990 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent27.test.tsx[0m (1.630 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent28.test.tsx[0m (2.318 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent29.test.tsx[0m (8.688 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent30.test.tsx[0m (7.851 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent31.test.tsx[0m (7.679 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent32.test.tsx[0m (3.229 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent33.test.tsx[0m (1.532 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent34.test.tsx[0m (6.539 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent35.test.tsx[0m (5.971 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent36.test.tsx[0m (4.154 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent37.test.tsx[0m (1.149 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent38.test.tsx[0m (6.697 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent39.test.tsx[0m (5.385 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent40.test.tsx[0m (4.461 s)
+[31m[1m FAIL [0m [2msrc/lib/[0m[1mprice.test.ts[0m
+  [31m●[0m formatPrice › rounds half up
+
+    [2mexpect([0m[31mreceived[0m[2m).[0mtoBe[2m([0m[32mexpected[0m[2m) // Object.is equality[0m
+
+    Expected: [32m42[0m
+    Received: [31m41[0m
+
+    [2m  12 |[0m   it('rounds half up', () => {
+    [31m[1m>[0m 13 |     expect(formatPrice(41.5)).toBe(42);
+    [2m     |[0m                               ^
+
+      [2mat Object.<anonymous> ([0msrc/lib/price.test.ts[2m:13:31)[0m
+
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent41.test.tsx[0m (9.199 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent42.test.tsx[0m (4.240 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent43.test.tsx[0m (4.217 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent44.test.tsx[0m (9.406 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent45.test.tsx[0m (3.469 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent46.test.tsx[0m (7.953 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent47.test.tsx[0m (2.433 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent48.test.tsx[0m (8.484 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent49.test.tsx[0m (1.531 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent50.test.tsx[0m (6.806 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent51.test.tsx[0m (2.790 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent52.test.tsx[0m (3.366 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent53.test.tsx[0m (7.891 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent54.test.tsx[0m (4.225 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent55.test.tsx[0m (9.503 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent56.test.tsx[0m (4.126 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent57.test.tsx[0m (3.240 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent58.test.tsx[0m (2.577 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent59.test.tsx[0m (6.935 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent60.test.tsx[0m (5.335 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent61.test.tsx[0m (9.212 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent62.test.tsx[0m (4.378 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent63.test.tsx[0m (8.566 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent64.test.tsx[0m (4.748 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent65.test.tsx[0m (7.445 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent66.test.tsx[0m (5.848 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent67.test.tsx[0m (9.909 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent68.test.tsx[0m (8.935 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent69.test.tsx[0m (6.455 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent70.test.tsx[0m (3.695 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent71.test.tsx[0m (3.955 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent72.test.tsx[0m (8.252 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent73.test.tsx[0m (1.969 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent74.test.tsx[0m (3.419 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent75.test.tsx[0m (2.252 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent76.test.tsx[0m (3.946 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent77.test.tsx[0m (5.158 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent78.test.tsx[0m (8.753 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent79.test.tsx[0m (3.343 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent80.test.tsx[0m (3.715 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent81.test.tsx[0m (7.853 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent82.test.tsx[0m (2.886 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent83.test.tsx[0m (3.750 s)
+[32m[1m PASS [0m [2msrc/components/[0m[1mComponent84.test.tsx[0m (3.980 s)
+
+[1mTest Suites: [0m[31m[1m1 failed[0m, [32m[1m85 passed[0m, 86 total
+[1mTests:       [0m[31m[1m1 failed[0m, [32m[1m412 passed[0m, 413 total
+[1mSnapshots:   [0m0 total
+[1mTime:        [0m18.204 s
+Ran all test suites.

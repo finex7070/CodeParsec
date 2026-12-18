@@ -1,0 +1,11 @@
+description = "cargo build: 200 Compiling lines on stdout, the borrow error on stderr"
+tool = "Bash"
+command = "cargo build"
+stderr_file = "cargo_stdout_and_stderr.stderr"
+must_keep = [
+  "error[E0382]: borrow of moved value: `config`",
+  "--> src/main.rs:27:20",
+  "value borrowed here after move",
+  "could not compile `server`",
+]
+max_ratio = 0.4

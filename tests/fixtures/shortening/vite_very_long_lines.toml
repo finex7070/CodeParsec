@@ -1,0 +1,10 @@
+description = "vite build error whose context lines carry kilobytes of minified code"
+tool = "Bash"
+command = "npm run build"
+must_keep = [
+  "x Build failed in 3.21s",
+  "/home/dev/shop-web/src/vendor/legacy-widgets.js:1:48213: ERROR: Unexpected \"}\"",
+  "at failureErrorWithLog (/home/dev/shop-web/node_modules/esbuild/lib/main.js:1472:15)",
+]
+must_keep_regex = ['\[\+\d+ chars\]']
+max_ratio = 0.5

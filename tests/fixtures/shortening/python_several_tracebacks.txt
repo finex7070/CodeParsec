@@ -1,0 +1,541 @@
+[2026-11-02 03:00:00] worker-0 picked job 503665 from queue default
+[2026-11-02 03:00:01] worker-1 picked job 481081 from queue default
+[2026-11-02 03:00:02] worker-2 picked job 817453 from queue default
+[2026-11-02 03:00:03] worker-3 picked job 825862 from queue default
+[2026-11-02 03:00:04] worker-0 picked job 875518 from queue default
+[2026-11-02 03:00:04] worker-0 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:00:05] worker-1 picked job 585314 from queue default
+[2026-11-02 03:00:06] worker-2 picked job 419106 from queue default
+[2026-11-02 03:00:07] worker-3 picked job 728273 from queue default
+[2026-11-02 03:00:08] worker-0 picked job 407075 from queue default
+[2026-11-02 03:00:09] worker-1 picked job 665271 from queue default
+[2026-11-02 03:00:10] worker-2 picked job 973537 from queue default
+[2026-11-02 03:00:11] worker-3 picked job 417170 from queue default
+[2026-11-02 03:00:12] worker-0 picked job 959886 from queue default
+[2026-11-02 03:00:13] worker-1 picked job 935499 from queue default
+[2026-11-02 03:00:13] worker-1 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:00:14] worker-2 picked job 157037 from queue default
+[2026-11-02 03:00:15] worker-3 picked job 659527 from queue default
+[2026-11-02 03:00:16] worker-0 picked job 590300 from queue default
+[2026-11-02 03:00:17] worker-1 picked job 539845 from queue default
+[2026-11-02 03:00:18] worker-2 picked job 996269 from queue default
+[2026-11-02 03:00:19] worker-3 picked job 785748 from queue default
+[2026-11-02 03:00:20] worker-0 picked job 273180 from queue default
+[2026-11-02 03:00:21] worker-1 picked job 465119 from queue default
+[2026-11-02 03:00:22] worker-2 picked job 604462 from queue default
+[2026-11-02 03:00:22] worker-2 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:00:23] worker-3 picked job 319646 from queue default
+[2026-11-02 03:00:24] worker-0 picked job 903085 from queue default
+[2026-11-02 03:00:25] worker-1 picked job 927994 from queue default
+[2026-11-02 03:00:26] worker-2 picked job 879391 from queue default
+[2026-11-02 03:00:27] worker-3 picked job 643480 from queue default
+[2026-11-02 03:00:28] worker-0 picked job 819129 from queue default
+[2026-11-02 03:00:29] worker-1 picked job 192964 from queue default
+[2026-11-02 03:00:30] worker-2 picked job 463558 from queue default
+[2026-11-02 03:00:31] worker-3 picked job 711435 from queue default
+[2026-11-02 03:00:31] worker-3 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:00:32] worker-0 picked job 544079 from queue default
+[2026-11-02 03:00:33] worker-1 picked job 304972 from queue default
+[2026-11-02 03:00:34] worker-2 picked job 543082 from queue default
+[2026-11-02 03:00:35] worker-3 picked job 205737 from queue default
+[2026-11-02 03:00:36] worker-0 picked job 508855 from queue default
+[2026-11-02 03:00:37] worker-1 picked job 635177 from queue default
+[2026-11-02 03:00:38] worker-2 picked job 175814 from queue default
+[2026-11-02 03:00:39] worker-3 picked job 891112 from queue default
+[2026-11-02 03:00:40] worker-0 picked job 183486 from queue default
+[2026-11-02 03:00:40] worker-0 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:00:41] worker-1 picked job 314581 from queue default
+[2026-11-02 03:00:42] worker-2 picked job 734845 from queue default
+[2026-11-02 03:00:43] worker-3 picked job 625200 from queue default
+[2026-11-02 03:00:44] worker-0 picked job 130164 from queue default
+[2026-11-02 03:00:45] worker-1 picked job 799442 from queue default
+[2026-11-02 03:00:46] worker-2 picked job 883240 from queue default
+[2026-11-02 03:00:47] worker-3 picked job 786028 from queue default
+[2026-11-02 03:00:48] worker-0 picked job 820832 from queue default
+[2026-11-02 03:00:49] worker-1 picked job 457343 from queue default
+[2026-11-02 03:00:49] worker-1 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:00:50] worker-2 picked job 695091 from queue default
+[2026-11-02 03:00:51] worker-3 picked job 653233 from queue default
+[2026-11-02 03:00:52] worker-0 picked job 607520 from queue default
+[2026-11-02 03:00:53] worker-1 picked job 938955 from queue default
+[2026-11-02 03:00:54] worker-2 picked job 348859 from queue default
+[2026-11-02 03:00:55] worker-3 picked job 457253 from queue default
+[2026-11-02 03:00:56] worker-0 picked job 975274 from queue default
+[2026-11-02 03:00:57] worker-1 picked job 478010 from queue default
+[2026-11-02 03:00:58] worker-2 picked job 434633 from queue default
+[2026-11-02 03:00:58] worker-2 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:00:59] worker-3 picked job 836334 from queue default
+[2026-11-02 03:01:00] worker-0 picked job 741294 from queue default
+[2026-11-02 03:01:01] worker-1 picked job 232346 from queue default
+[2026-11-02 03:01:02] worker-2 picked job 981911 from queue default
+[2026-11-02 03:01:03] worker-3 picked job 924362 from queue default
+[2026-11-02 03:01:04] worker-0 picked job 985980 from queue default
+[2026-11-02 03:01:05] worker-1 picked job 875996 from queue default
+[2026-11-02 03:01:06] worker-2 picked job 414526 from queue default
+[2026-11-02 03:01:07] worker-3 picked job 848605 from queue default
+[2026-11-02 03:01:07] worker-3 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:01:08] worker-0 picked job 764935 from queue default
+[2026-11-02 03:01:09] worker-1 picked job 522760 from queue default
+[2026-11-02 03:01:10] worker-2 picked job 149788 from queue default
+[2026-11-02 03:01:11] worker-3 picked job 490064 from queue default
+[2026-11-02 03:01:12] worker-0 picked job 368253 from queue default
+[2026-11-02 03:01:13] worker-1 picked job 593580 from queue default
+[2026-11-02 03:01:14] worker-2 picked job 288465 from queue default
+[2026-11-02 03:01:15] worker-3 picked job 633146 from queue default
+[2026-11-02 03:01:16] worker-0 picked job 858171 from queue default
+[2026-11-02 03:01:16] worker-0 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:01:17] worker-1 picked job 878997 from queue default
+[2026-11-02 03:01:18] worker-2 picked job 657433 from queue default
+[2026-11-02 03:01:19] worker-3 picked job 474462 from queue default
+[2026-11-02 03:01:20] worker-0 picked job 910855 from queue default
+[2026-11-02 03:01:21] worker-1 picked job 145722 from queue default
+[2026-11-02 03:01:22] worker-2 picked job 242110 from queue default
+[2026-11-02 03:01:23] worker-3 picked job 699157 from queue default
+[2026-11-02 03:01:24] worker-0 picked job 735625 from queue default
+[2026-11-02 03:01:25] worker-1 picked job 965594 from queue default
+[2026-11-02 03:01:25] worker-1 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:01:26] worker-2 picked job 790641 from queue default
+[2026-11-02 03:01:27] worker-3 picked job 454407 from queue default
+[2026-11-02 03:01:28] worker-0 picked job 285404 from queue default
+[2026-11-02 03:01:29] worker-1 picked job 902194 from queue default
+[2026-11-02 03:01:30] worker-2 picked job 239116 from queue default
+[2026-11-02 03:01:31] worker-3 picked job 376181 from queue default
+[2026-11-02 03:01:32] worker-0 picked job 676545 from queue default
+[2026-11-02 03:01:33] worker-1 picked job 483623 from queue default
+[2026-11-02 03:01:34] worker-2 picked job 486888 from queue default
+[2026-11-02 03:01:34] worker-2 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:01:35] worker-3 picked job 453959 from queue default
+[2026-11-02 03:01:36] worker-0 picked job 658443 from queue default
+[2026-11-02 03:01:37] worker-1 picked job 968930 from queue default
+[2026-11-02 03:01:38] worker-2 picked job 126289 from queue default
+[2026-11-02 03:01:39] worker-3 picked job 108295 from queue default
+[2026-11-02 03:01:40] worker-0 picked job 780518 from queue default
+[2026-11-02 03:01:41] worker-1 picked job 748487 from queue default
+[2026-11-02 03:01:42] worker-2 picked job 217074 from queue default
+[2026-11-02 03:01:43] worker-3 picked job 318471 from queue default
+[2026-11-02 03:01:43] worker-3 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:01:44] worker-0 picked job 866690 from queue default
+[2026-11-02 03:01:45] worker-1 picked job 456349 from queue default
+[2026-11-02 03:01:46] worker-2 picked job 972639 from queue default
+[2026-11-02 03:01:47] worker-3 picked job 468345 from queue default
+[2026-11-02 03:01:48] worker-0 picked job 405283 from queue default
+[2026-11-02 03:01:49] worker-1 picked job 978299 from queue default
+[2026-11-02 03:01:50] worker-2 picked job 347838 from queue default
+[2026-11-02 03:01:51] worker-3 picked job 333404 from queue default
+[2026-11-02 03:01:52] worker-0 picked job 787173 from queue default
+[2026-11-02 03:01:52] worker-0 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:01:53] worker-1 picked job 383781 from queue default
+[2026-11-02 03:01:54] worker-2 picked job 232741 from queue default
+[2026-11-02 03:01:55] worker-3 picked job 443012 from queue default
+[2026-11-02 03:01:56] worker-0 picked job 644860 from queue default
+[2026-11-02 03:01:57] worker-1 picked job 811133 from queue default
+[2026-11-02 03:01:58] worker-2 picked job 634526 from queue default
+[2026-11-02 03:01:59] worker-3 picked job 370187 from queue default
+[2026-11-02 03:02:00] worker-0 picked job 879572 from queue default
+[2026-11-02 03:02:01] worker-1 picked job 422914 from queue default
+[2026-11-02 03:02:01] worker-1 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:02:02] worker-2 picked job 662498 from queue default
+[2026-11-02 03:02:03] worker-3 picked job 329241 from queue default
+[2026-11-02 03:02:04] worker-0 picked job 524404 from queue default
+[2026-11-02 03:02:05] worker-1 picked job 817503 from queue default
+[2026-11-02 03:02:06] worker-2 picked job 969409 from queue default
+[2026-11-02 03:02:07] worker-3 picked job 267512 from queue default
+[2026-11-02 03:02:08] worker-0 picked job 936533 from queue default
+[2026-11-02 03:02:09] worker-1 picked job 123549 from queue default
+[2026-11-02 03:02:10] worker-2 picked job 418460 from queue default
+[2026-11-02 03:02:10] worker-2 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:02:11] worker-3 picked job 238928 from queue default
+[2026-11-02 03:02:12] worker-0 picked job 493767 from queue default
+[2026-11-02 03:02:13] worker-1 picked job 287443 from queue default
+[2026-11-02 03:02:14] worker-2 picked job 978928 from queue default
+[2026-11-02 03:02:15] worker-3 picked job 508704 from queue default
+[2026-11-02 03:02:16] worker-0 picked job 156378 from queue default
+[2026-11-02 03:02:17] worker-1 picked job 327459 from queue default
+[2026-11-02 03:02:18] worker-2 picked job 626503 from queue default
+[2026-11-02 03:02:19] worker-3 picked job 255869 from queue default
+[2026-11-02 03:02:19] worker-3 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:02:20] worker-0 picked job 966772 from queue default
+[2026-11-02 03:02:21] worker-1 picked job 502915 from queue default
+[2026-11-02 03:02:22] worker-2 picked job 997686 from queue default
+[2026-11-02 03:02:23] worker-3 picked job 917451 from queue default
+[2026-11-02 03:02:24] worker-0 picked job 475003 from queue default
+[2026-11-02 03:02:25] worker-1 picked job 261091 from queue default
+[2026-11-02 03:02:26] worker-2 picked job 740608 from queue default
+[2026-11-02 03:02:27] worker-3 picked job 623224 from queue default
+[2026-11-02 03:02:28] worker-0 picked job 967347 from queue default
+[2026-11-02 03:02:28] worker-0 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:02:29] worker-1 picked job 130551 from queue default
+[2026-11-02 03:02:30] worker-2 picked job 766913 from queue default
+[2026-11-02 03:02:30] worker-2 job failed
+Traceback (most recent call last):
+  File "/srv/worker/tasks/import_csv.py", line 118, in parse_row
+    qty = int(row["quantity"])
+ValueError: invalid literal for int() with base 10: '12,5'
+[2026-11-02 03:02:31] worker-3 picked job 618232 from queue default
+[2026-11-02 03:02:32] worker-0 picked job 241985 from queue default
+[2026-11-02 03:02:33] worker-1 picked job 935335 from queue default
+[2026-11-02 03:02:34] worker-2 picked job 219514 from queue default
+[2026-11-02 03:02:35] worker-3 picked job 914804 from queue default
+[2026-11-02 03:02:36] worker-0 picked job 813540 from queue default
+[2026-11-02 03:02:37] worker-1 picked job 723046 from queue default
+[2026-11-02 03:02:37] worker-1 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:02:38] worker-2 picked job 515703 from queue default
+[2026-11-02 03:02:39] worker-3 picked job 118720 from queue default
+[2026-11-02 03:02:40] worker-0 picked job 944745 from queue default
+[2026-11-02 03:02:41] worker-1 picked job 712007 from queue default
+[2026-11-02 03:02:42] worker-2 picked job 311667 from queue default
+[2026-11-02 03:02:43] worker-3 picked job 412342 from queue default
+[2026-11-02 03:02:44] worker-0 picked job 297715 from queue default
+[2026-11-02 03:02:45] worker-1 picked job 757407 from queue default
+[2026-11-02 03:02:46] worker-2 picked job 685277 from queue default
+[2026-11-02 03:02:46] worker-2 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:02:47] worker-3 picked job 611490 from queue default
+[2026-11-02 03:02:48] worker-0 picked job 796506 from queue default
+[2026-11-02 03:02:49] worker-1 picked job 770445 from queue default
+[2026-11-02 03:02:50] worker-2 picked job 904968 from queue default
+[2026-11-02 03:02:51] worker-3 picked job 178681 from queue default
+[2026-11-02 03:02:52] worker-0 picked job 534723 from queue default
+[2026-11-02 03:02:53] worker-1 picked job 210960 from queue default
+[2026-11-02 03:02:54] worker-2 picked job 913214 from queue default
+[2026-11-02 03:02:55] worker-3 picked job 999276 from queue default
+[2026-11-02 03:02:55] worker-3 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:02:56] worker-0 picked job 878174 from queue default
+[2026-11-02 03:02:57] worker-1 picked job 436881 from queue default
+[2026-11-02 03:02:58] worker-2 picked job 581792 from queue default
+[2026-11-02 03:02:59] worker-3 picked job 313760 from queue default
+[2026-11-02 03:03:00] worker-0 picked job 754149 from queue default
+[2026-11-02 03:03:01] worker-1 picked job 302803 from queue default
+[2026-11-02 03:03:02] worker-2 picked job 359898 from queue default
+[2026-11-02 03:03:03] worker-3 picked job 787569 from queue default
+[2026-11-02 03:03:04] worker-0 picked job 494776 from queue default
+[2026-11-02 03:03:04] worker-0 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:03:05] worker-1 picked job 545861 from queue default
+[2026-11-02 03:03:06] worker-2 picked job 535028 from queue default
+[2026-11-02 03:03:07] worker-3 picked job 644608 from queue default
+[2026-11-02 03:03:08] worker-0 picked job 174962 from queue default
+[2026-11-02 03:03:09] worker-1 picked job 267794 from queue default
+[2026-11-02 03:03:10] worker-2 picked job 249321 from queue default
+[2026-11-02 03:03:11] worker-3 picked job 363197 from queue default
+[2026-11-02 03:03:12] worker-0 picked job 365530 from queue default
+[2026-11-02 03:03:13] worker-1 picked job 319437 from queue default
+[2026-11-02 03:03:13] worker-1 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:03:14] worker-2 picked job 302366 from queue default
+[2026-11-02 03:03:15] worker-3 picked job 587836 from queue default
+[2026-11-02 03:03:16] worker-0 picked job 624180 from queue default
+[2026-11-02 03:03:17] worker-1 picked job 120242 from queue default
+[2026-11-02 03:03:18] worker-2 picked job 820148 from queue default
+[2026-11-02 03:03:19] worker-3 picked job 666152 from queue default
+[2026-11-02 03:03:20] worker-0 picked job 886645 from queue default
+[2026-11-02 03:03:21] worker-1 picked job 725918 from queue default
+[2026-11-02 03:03:22] worker-2 picked job 630136 from queue default
+[2026-11-02 03:03:22] worker-2 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:03:23] worker-3 picked job 577402 from queue default
+[2026-11-02 03:03:24] worker-0 picked job 501248 from queue default
+[2026-11-02 03:03:25] worker-1 picked job 961500 from queue default
+[2026-11-02 03:03:26] worker-2 picked job 435185 from queue default
+[2026-11-02 03:03:27] worker-3 picked job 948823 from queue default
+[2026-11-02 03:03:28] worker-0 picked job 864201 from queue default
+[2026-11-02 03:03:29] worker-1 picked job 250765 from queue default
+[2026-11-02 03:03:30] worker-2 picked job 733465 from queue default
+[2026-11-02 03:03:31] worker-3 picked job 579233 from queue default
+[2026-11-02 03:03:31] worker-3 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:03:32] worker-0 picked job 845397 from queue default
+[2026-11-02 03:03:33] worker-1 picked job 357565 from queue default
+[2026-11-02 03:03:34] worker-2 picked job 721394 from queue default
+[2026-11-02 03:03:35] worker-3 picked job 605491 from queue default
+[2026-11-02 03:03:36] worker-0 picked job 873956 from queue default
+[2026-11-02 03:03:37] worker-1 picked job 290644 from queue default
+[2026-11-02 03:03:38] worker-2 picked job 455263 from queue default
+[2026-11-02 03:03:39] worker-3 picked job 587329 from queue default
+[2026-11-02 03:03:40] worker-0 picked job 783253 from queue default
+[2026-11-02 03:03:40] worker-0 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:03:41] worker-1 picked job 590575 from queue default
+[2026-11-02 03:03:42] worker-2 picked job 187896 from queue default
+[2026-11-02 03:03:42] worker-2 job failed
+Traceback (most recent call last):
+  File "/srv/worker/tasks/notify.py", line 22, in send
+    template.render(ctx)
+AttributeError: 'NoneType' object has no attribute 'render'
+[2026-11-02 03:03:43] worker-3 picked job 770067 from queue default
+[2026-11-02 03:03:44] worker-0 picked job 779378 from queue default
+[2026-11-02 03:03:45] worker-1 picked job 415880 from queue default
+[2026-11-02 03:03:46] worker-2 picked job 715492 from queue default
+[2026-11-02 03:03:47] worker-3 picked job 929545 from queue default
+[2026-11-02 03:03:48] worker-0 picked job 869831 from queue default
+[2026-11-02 03:03:49] worker-1 picked job 180855 from queue default
+[2026-11-02 03:03:49] worker-1 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:03:50] worker-2 picked job 170365 from queue default
+[2026-11-02 03:03:51] worker-3 picked job 799790 from queue default
+[2026-11-02 03:03:52] worker-0 picked job 324809 from queue default
+[2026-11-02 03:03:53] worker-1 picked job 786720 from queue default
+[2026-11-02 03:03:54] worker-2 picked job 948792 from queue default
+[2026-11-02 03:03:55] worker-3 picked job 501555 from queue default
+[2026-11-02 03:03:56] worker-0 picked job 305822 from queue default
+[2026-11-02 03:03:57] worker-1 picked job 113031 from queue default
+[2026-11-02 03:03:58] worker-2 picked job 455738 from queue default
+[2026-11-02 03:03:58] worker-2 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:03:59] worker-3 picked job 360813 from queue default
+[2026-11-02 03:04:00] worker-0 picked job 230608 from queue default
+[2026-11-02 03:04:01] worker-1 picked job 868527 from queue default
+[2026-11-02 03:04:02] worker-2 picked job 323621 from queue default
+[2026-11-02 03:04:03] worker-3 picked job 743668 from queue default
+[2026-11-02 03:04:04] worker-0 picked job 610404 from queue default
+[2026-11-02 03:04:05] worker-1 picked job 799046 from queue default
+[2026-11-02 03:04:06] worker-2 picked job 948035 from queue default
+[2026-11-02 03:04:07] worker-3 picked job 422681 from queue default
+[2026-11-02 03:04:07] worker-3 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:04:08] worker-0 picked job 647368 from queue default
+[2026-11-02 03:04:09] worker-1 picked job 153872 from queue default
+[2026-11-02 03:04:10] worker-2 picked job 548302 from queue default
+[2026-11-02 03:04:11] worker-3 picked job 851559 from queue default
+[2026-11-02 03:04:12] worker-0 picked job 751829 from queue default
+[2026-11-02 03:04:13] worker-1 picked job 346089 from queue default
+[2026-11-02 03:04:14] worker-2 picked job 639349 from queue default
+[2026-11-02 03:04:15] worker-3 picked job 735140 from queue default
+[2026-11-02 03:04:16] worker-0 picked job 896101 from queue default
+[2026-11-02 03:04:16] worker-0 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:04:17] worker-1 picked job 524120 from queue default
+[2026-11-02 03:04:18] worker-2 picked job 525437 from queue default
+[2026-11-02 03:04:19] worker-3 picked job 934355 from queue default
+[2026-11-02 03:04:20] worker-0 picked job 629166 from queue default
+[2026-11-02 03:04:21] worker-1 picked job 430930 from queue default
+[2026-11-02 03:04:22] worker-2 picked job 751759 from queue default
+[2026-11-02 03:04:23] worker-3 picked job 916108 from queue default
+[2026-11-02 03:04:24] worker-0 picked job 527565 from queue default
+[2026-11-02 03:04:25] worker-1 picked job 557472 from queue default
+[2026-11-02 03:04:25] worker-1 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:04:26] worker-2 picked job 508790 from queue default
+[2026-11-02 03:04:27] worker-3 picked job 945297 from queue default
+[2026-11-02 03:04:28] worker-0 picked job 995456 from queue default
+[2026-11-02 03:04:29] worker-1 picked job 853940 from queue default
+[2026-11-02 03:04:30] worker-2 picked job 504641 from queue default
+[2026-11-02 03:04:31] worker-3 picked job 147374 from queue default
+[2026-11-02 03:04:32] worker-0 picked job 596674 from queue default
+[2026-11-02 03:04:33] worker-1 picked job 969124 from queue default
+[2026-11-02 03:04:34] worker-2 picked job 464417 from queue default
+[2026-11-02 03:04:34] worker-2 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:04:35] worker-3 picked job 407831 from queue default
+[2026-11-02 03:04:36] worker-0 picked job 841273 from queue default
+[2026-11-02 03:04:37] worker-1 picked job 669597 from queue default
+[2026-11-02 03:04:38] worker-2 picked job 175892 from queue default
+[2026-11-02 03:04:39] worker-3 picked job 885914 from queue default
+[2026-11-02 03:04:40] worker-0 picked job 256447 from queue default
+[2026-11-02 03:04:41] worker-1 picked job 783708 from queue default
+[2026-11-02 03:04:42] worker-2 picked job 627190 from queue default
+[2026-11-02 03:04:43] worker-3 picked job 374809 from queue default
+[2026-11-02 03:04:43] worker-3 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:04:44] worker-0 picked job 790000 from queue default
+[2026-11-02 03:04:45] worker-1 picked job 541235 from queue default
+[2026-11-02 03:04:46] worker-2 picked job 694118 from queue default
+[2026-11-02 03:04:47] worker-3 picked job 914422 from queue default
+[2026-11-02 03:04:48] worker-0 picked job 707253 from queue default
+[2026-11-02 03:04:49] worker-1 picked job 485656 from queue default
+[2026-11-02 03:04:50] worker-2 picked job 530123 from queue default
+[2026-11-02 03:04:51] worker-3 picked job 378287 from queue default
+[2026-11-02 03:04:52] worker-0 picked job 656943 from queue default
+[2026-11-02 03:04:52] worker-0 job failed, retrying
+Traceback (most recent call last):
+  File "/srv/worker/tasks/sync.py", line 57, in run
+    resp = client.fetch(batch)
+  File "/srv/worker/http.py", line 31, in fetch
+    raise TimeoutError(f"upstream did not answer within {self.timeout}s")
+TimeoutError: upstream did not answer within 30s
+[2026-11-02 03:04:53] worker-1 picked job 374541 from queue default
+[2026-11-02 03:04:54] worker-2 picked job 481527 from queue default
+[2026-11-02 03:04:55] worker-3 picked job 244749 from queue default
+[2026-11-02 03:04:56] worker-0 picked job 225299 from queue default
+[2026-11-02 03:04:57] worker-1 picked job 937616 from queue default
+[2026-11-02 03:04:58] worker-2 picked job 173771 from queue default
+[2026-11-02 03:04:59] worker-3 picked job 219172 from queue default

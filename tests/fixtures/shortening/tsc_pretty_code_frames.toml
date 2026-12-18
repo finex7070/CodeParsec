@@ -1,0 +1,8 @@
+description = "tsc --pretty: 80 TS7006 errors with code frames and one different TS2741 error"
+tool = "Bash"
+command = "npx tsc --noEmit --pretty"
+must_keep = [
+  "src/store/session.ts:77:3 - error TS2741: Property 'expiresAt' is missing",
+  "src/components/widgets/Widget00.tsx:10:5 - error TS7006",
+  "Found 81 errors in 81 files.",
+]

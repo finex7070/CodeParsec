@@ -1,0 +1,413 @@
+src/components/widgets/Widget00.tsx:10:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+10     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget01.tsx:11:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+11     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget02.tsx:12:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+12     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget03.tsx:13:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+13     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget04.tsx:14:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+14     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget05.tsx:15:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+15     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget06.tsx:16:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+16     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget07.tsx:17:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+17     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget08.tsx:18:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+18     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget09.tsx:19:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+19     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget10.tsx:20:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+20     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget11.tsx:21:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+21     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget12.tsx:22:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+22     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget13.tsx:23:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+23     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget14.tsx:24:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+24     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget15.tsx:25:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+25     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget16.tsx:26:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+26     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget17.tsx:27:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+27     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget18.tsx:28:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+28     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget19.tsx:29:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+29     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget20.tsx:30:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+30     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget21.tsx:31:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+31     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget22.tsx:32:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+32     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget23.tsx:33:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+33     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget24.tsx:34:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+34     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget25.tsx:35:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+35     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget26.tsx:36:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+36     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget27.tsx:37:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+37     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget28.tsx:38:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+38     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget29.tsx:39:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+39     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget30.tsx:40:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+40     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget31.tsx:41:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+41     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget32.tsx:42:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+42     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget33.tsx:43:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+43     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget34.tsx:44:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+44     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget35.tsx:45:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+45     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget36.tsx:46:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+46     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget37.tsx:47:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+47     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget38.tsx:48:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+48     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget39.tsx:49:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+49     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget40.tsx:50:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+50     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget41.tsx:51:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+51     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/store/session.ts:77:3 - error TS2741: Property 'expiresAt' is missing in type '{ token: string; }' but required in type 'Session'.
+
+77   return { token };
+     ~~~~~~
+
+  src/store/types.ts:12:3
+    12   expiresAt: number;
+         ~~~~~~~~~
+    'expiresAt' is declared here.
+
+src/components/widgets/Widget42.tsx:52:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+52     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget43.tsx:53:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+53     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget44.tsx:54:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+54     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget45.tsx:55:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+55     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget46.tsx:56:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+56     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget47.tsx:57:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+57     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget48.tsx:58:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+58     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget49.tsx:59:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+59     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget50.tsx:60:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+60     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget51.tsx:61:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+61     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget52.tsx:62:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+62     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget53.tsx:63:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+63     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget54.tsx:64:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+64     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget55.tsx:65:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+65     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget56.tsx:66:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+66     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget57.tsx:67:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+67     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget58.tsx:68:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+68     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget59.tsx:69:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+69     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget60.tsx:70:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+70     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget61.tsx:71:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+71     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget62.tsx:72:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+72     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget63.tsx:73:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+73     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget64.tsx:74:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+74     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget65.tsx:75:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+75     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget66.tsx:76:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+76     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget67.tsx:77:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+77     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget68.tsx:78:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+78     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget69.tsx:79:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+79     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget70.tsx:80:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+80     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget71.tsx:81:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+81     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget72.tsx:82:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+82     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget73.tsx:83:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+83     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget74.tsx:84:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+84     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget75.tsx:85:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+85     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget76.tsx:86:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+86     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget77.tsx:87:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+87     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget78.tsx:88:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+88     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+src/components/widgets/Widget79.tsx:89:5 - error TS7006: Parameter 'evt' implicitly has an 'any' type.
+
+89     onChange={(evt) => setValue(evt.target.value)}
+            ~~~
+
+
+Found 81 errors in 81 files.
+

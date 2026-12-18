@@ -1,0 +1,77 @@
+{
+  "name": "codeparsec",
+  "version": "1.0.0",
+  "license": "AGPL-3.0-only",
+  "description": "Saves tokens when reading code, logs and data, and keeps knowledge locally.",
+  "author": {
+    "name": "finex7070"
+  },
+  "userConfig": {
+    "code_outline": {
+      "type": "boolean",
+      "title": "Code outline",
+      "default": true,
+      "description": "Commands codeparsec code outline and code read for reading code cheaply."
+    },
+    "read_guard": {
+      "type": "boolean",
+      "title": "Read guard",
+      "default": true,
+      "description": "Turns away the first raw read of a large code, data or log file once per file type and names the cheaper command."
+    },
+    "token_saving": {
+      "type": "boolean",
+      "title": "Shorten outputs",
+      "default": true,
+      "description": "Shortens long Bash, PowerShell and Grep outputs; the original stays available via codeparsec get."
+    },
+    "log_reader": {
+      "type": "boolean",
+      "title": "Log reader",
+      "default": true,
+      "description": "Command codeparsec logs: logs as grouped entries with filters."
+    },
+    "data_reader": {
+      "type": "boolean",
+      "title": "Data reader",
+      "default": true,
+      "description": "Command codeparsec data: structure of JSON, YAML, XML, CSV, Unity assets, Compose and .NET project files."
+    },
+    "diff_reader": {
+      "type": "boolean",
+      "title": "Diff reader",
+      "default": true,
+      "description": "Command codeparsec diff: overview per file plus source changes; also summarises git diff and git show."
+    },
+    "delta_reads": {
+      "type": "boolean",
+      "title": "Delta reads",
+      "default": true,
+      "description": "On a repeated read of a file, return only the changes. The header says how to get the whole file."
+    },
+    "image_reader": {
+      "type": "boolean",
+      "title": "Image reader",
+      "default": true,
+      "description": "A Read of a large image (long edge above 1600 px) comes back scaled down; codeparsec image crops details at full resolution."
+    },
+    "pdf_reader": {
+      "type": "boolean",
+      "title": "PDF reader",
+      "default": true,
+      "description": "A Read of a whole PDF comes back as its text, page by page; codeparsec pdf renders single pages as images."
+    },
+    "memory": {
+      "type": "boolean",
+      "title": "Memory",
+      "default": true,
+      "description": "Targeted remembering and recall in memory (codeparsec memory), start digest and matching entries on every prompt."
+    },
+    "sessions": {
+      "type": "boolean",
+      "title": "Session recall",
+      "default": true,
+      "description": "Search the local transcripts of earlier sessions (codeparsec sessions) and a hint line for matching prompts. Nothing leaves the machine."
+    }
+  }
+}

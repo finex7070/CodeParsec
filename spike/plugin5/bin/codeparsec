@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Spike: minimale CLI. Unterstuetzt nur "codeparsec code outline <Datei>" und "codeparsec code read <Datei> <Symbol>".
+here="$(cd "$(dirname "$0")/../.." && pwd)"
+echo "$(date +%s) $*" >> "$here/logs/codeparsec_calls.log"
+if [ "$1" = "code" ] && { [ "$2" = "outline" ] || [ "$2" = "read" ]; }; then
+  shift
+  exec "$here/.venv/Scripts/python.exe" "$here/readers/code/outline.py" "$@"
+fi
+echo "codeparsec (Spike): nur 'code outline <Datei>' und 'code read <Datei> <Symbol>'" >&2
+exit 2

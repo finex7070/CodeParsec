@@ -1,0 +1,6 @@
+ladybug==0.23.1
+tree-sitter
+tree-sitter-c-sharp
+tree-sitter-php
+tree-sitter-python
+protobuf

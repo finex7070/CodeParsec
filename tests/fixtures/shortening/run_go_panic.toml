@@ -1,0 +1,11 @@
+description = "codeparsec run: 200 request lines, then a Go panic with goroutine trace"
+tool = "run"
+command = "go run ./cmd/svc"
+exit_code = 2
+must_keep = [
+  "panic: runtime error: index out of range [5] with length 3",
+  "/home/dev/svc/internal/store/ring.go:57",
+  "/home/dev/svc/internal/httpapi/orders.go:118",
+  "exit status 2",
+]
+max_ratio = 0.4

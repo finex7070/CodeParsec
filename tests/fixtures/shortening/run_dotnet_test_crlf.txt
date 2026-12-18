@@ -1,0 +1,197 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Shop.Module00 -> C:\work\shop\src\Module00\bin\Debug\net8.0\Shop.Module00.dll
+  Shop.Module01 -> C:\work\shop\src\Module01\bin\Debug\net8.0\Shop.Module01.dll
+  Shop.Module02 -> C:\work\shop\src\Module02\bin\Debug\net8.0\Shop.Module02.dll
+  Shop.Module03 -> C:\work\shop\src\Module03\bin\Debug\net8.0\Shop.Module03.dll
+  Shop.Module04 -> C:\work\shop\src\Module04\bin\Debug\net8.0\Shop.Module04.dll
+  Shop.Module05 -> C:\work\shop\src\Module05\bin\Debug\net8.0\Shop.Module05.dll
+  Shop.Module06 -> C:\work\shop\src\Module06\bin\Debug\net8.0\Shop.Module06.dll
+  Shop.Module07 -> C:\work\shop\src\Module07\bin\Debug\net8.0\Shop.Module07.dll
+  Shop.Module08 -> C:\work\shop\src\Module08\bin\Debug\net8.0\Shop.Module08.dll
+  Shop.Module09 -> C:\work\shop\src\Module09\bin\Debug\net8.0\Shop.Module09.dll
+  Shop.Module10 -> C:\work\shop\src\Module10\bin\Debug\net8.0\Shop.Module10.dll
+  Shop.Module11 -> C:\work\shop\src\Module11\bin\Debug\net8.0\Shop.Module11.dll
+  Shop.Module12 -> C:\work\shop\src\Module12\bin\Debug\net8.0\Shop.Module12.dll
+  Shop.Module13 -> C:\work\shop\src\Module13\bin\Debug\net8.0\Shop.Module13.dll
+  Shop.Module14 -> C:\work\shop\src\Module14\bin\Debug\net8.0\Shop.Module14.dll
+  Shop.Module15 -> C:\work\shop\src\Module15\bin\Debug\net8.0\Shop.Module15.dll
+  Shop.Module16 -> C:\work\shop\src\Module16\bin\Debug\net8.0\Shop.Module16.dll
+  Shop.Module17 -> C:\work\shop\src\Module17\bin\Debug\net8.0\Shop.Module17.dll
+  Shop.Module18 -> C:\work\shop\src\Module18\bin\Debug\net8.0\Shop.Module18.dll
+  Shop.Module19 -> C:\work\shop\src\Module19\bin\Debug\net8.0\Shop.Module19.dll
+  Shop.Module20 -> C:\work\shop\src\Module20\bin\Debug\net8.0\Shop.Module20.dll
+  Shop.Module21 -> C:\work\shop\src\Module21\bin\Debug\net8.0\Shop.Module21.dll
+  Shop.Module22 -> C:\work\shop\src\Module22\bin\Debug\net8.0\Shop.Module22.dll
+  Shop.Module23 -> C:\work\shop\src\Module23\bin\Debug\net8.0\Shop.Module23.dll
+  Shop.Module24 -> C:\work\shop\src\Module24\bin\Debug\net8.0\Shop.Module24.dll
+  Shop.Module25 -> C:\work\shop\src\Module25\bin\Debug\net8.0\Shop.Module25.dll
+  Shop.Module26 -> C:\work\shop\src\Module26\bin\Debug\net8.0\Shop.Module26.dll
+  Shop.Module27 -> C:\work\shop\src\Module27\bin\Debug\net8.0\Shop.Module27.dll
+  Shop.Module28 -> C:\work\shop\src\Module28\bin\Debug\net8.0\Shop.Module28.dll
+  Shop.Module29 -> C:\work\shop\src\Module29\bin\Debug\net8.0\Shop.Module29.dll
+Test run for C:\work\shop\tests\Shop.Tests\bin\Debug\net8.0\Shop.Tests.dll (.NETCoreApp,Version=v8.0)
+VSTest version 17.10.0 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+  Passed Shop.Tests.Catalog.ProductTests.Case000 [13 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case001 [7 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case002 [29 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case003 [28 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case004 [5 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case005 [18 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case006 [30 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case007 [13 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case008 [21 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case009 [11 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case010 [3 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case011 [9 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case012 [28 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case013 [3 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case014 [6 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case015 [8 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case016 [1 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case017 [23 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case018 [12 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case019 [27 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case020 [21 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case021 [12 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case022 [17 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case023 [11 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case024 [15 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case025 [15 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case026 [1 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case027 [30 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case028 [11 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case029 [4 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case030 [21 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case031 [13 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case032 [14 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case033 [17 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case034 [6 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case035 [24 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case036 [4 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case037 [30 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case038 [28 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case039 [22 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case040 [1 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case041 [2 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case042 [24 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case043 [5 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case044 [29 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case045 [29 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case046 [28 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case047 [21 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case048 [18 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case049 [6 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case050 [19 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case051 [13 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case052 [15 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case053 [19 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case054 [1 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case055 [12 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case056 [14 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case057 [22 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case058 [17 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case059 [15 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case060 [24 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case061 [1 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case062 [19 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case063 [19 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case064 [27 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case065 [4 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case066 [13 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case067 [15 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case068 [9 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case069 [12 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case070 [19 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case071 [28 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case072 [14 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case073 [22 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case074 [8 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case075 [30 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case076 [8 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case077 [30 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case078 [28 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case079 [9 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case080 [28 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case081 [26 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case082 [15 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case083 [16 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case084 [18 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case085 [18 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case086 [21 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case087 [6 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case088 [16 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case089 [15 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case090 [11 ms]
+  Failed Shop.Tests.Cart.CartTests.Total_IncludesTax [12 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 119.00
+Actual:   100.00
+  Stack Trace:
+     at Shop.Tests.Cart.CartTests.Total_IncludesTax() in C:\work\shop\tests\Shop.Tests\Cart\CartTests.cs:line 42
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+  Passed Shop.Tests.Catalog.ProductTests.Case091 [14 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case092 [20 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case093 [9 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case094 [20 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case095 [13 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case096 [15 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case097 [18 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case098 [17 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case099 [20 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case100 [12 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case101 [27 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case102 [26 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case103 [27 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case104 [8 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case105 [30 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case106 [27 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case107 [21 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case108 [23 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case109 [27 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case110 [13 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case111 [18 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case112 [9 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case113 [5 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case114 [19 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case115 [30 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case116 [15 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case117 [5 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case118 [23 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case119 [4 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case120 [22 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case121 [13 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case122 [18 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case123 [25 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case124 [5 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case125 [12 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case126 [25 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case127 [5 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case128 [17 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case129 [22 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case130 [6 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case131 [24 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case132 [17 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case133 [15 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case134 [25 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case135 [9 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case136 [28 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case137 [8 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case138 [8 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case139 [17 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case140 [1 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case141 [23 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case142 [7 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case143 [1 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case144 [2 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case145 [21 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case146 [10 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case147 [10 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case148 [27 ms]
+  Passed Shop.Tests.Catalog.ProductTests.Case149 [16 ms]
+
+Failed!  - Failed:     1, Passed:   150, Skipped:     0, Total:   151, Duration: 2 s - Shop.Tests.dll (net8.0)

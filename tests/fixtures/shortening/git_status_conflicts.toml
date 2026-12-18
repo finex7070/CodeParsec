@@ -1,0 +1,9 @@
+description = "git status mid-merge: 90 staged files, two conflicts, 60 untracked files"
+tool = "Bash"
+command = "git status"
+must_keep = [
+  "On branch feature/checkout-v2",
+  "You have unmerged paths.",
+  "both modified:   src/Checkout/PaymentService.cs",
+  "both modified:   src/Checkout/Tests/PaymentServiceTests.cs",
+]

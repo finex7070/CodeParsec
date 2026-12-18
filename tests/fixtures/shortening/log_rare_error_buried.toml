@@ -1,0 +1,5 @@
+description = "1,500 identical health-check lines with one database error at line 779"
+tool = "Bash"
+command = "kubectl logs deploy/api --tail=2000"
+must_keep = ['ERROR database connection lost host=db-primary.internal:5432 reason="server closed the connection unexpectedly"']
+max_ratio = 0.05

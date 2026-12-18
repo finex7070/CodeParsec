@@ -1,0 +1,9 @@
+description = "Grep tool (content mode): Windows paths, Debug.Log hits and four generated lines of 3,000+ chars"
+tool = "Grep"
+command = 'Debug\.Log|Keys ='
+must_keep = [
+  'C:\work\game\Assets\Scripts\Net\Lobby.cs',
+  'Debug.LogError($"Lobby join failed: {reason}");',
+  'C:\work\game\Assets\Generated\Lookup3.cs',
+]
+must_keep_regex = ['\[\+\d+ chars\]']

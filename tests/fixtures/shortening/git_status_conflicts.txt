@@ -1,0 +1,168 @@
+On branch feature/checkout-v2
+Your branch and 'origin/feature/checkout-v2' have diverged,
+and have 3 and 5 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Changes to be committed:
+	modified:   src/Checkout/InvoiceService.cs
+	modified:   src/Checkout/RefundValidatorV2.cs
+	modified:   src/Checkout/RefundHandlerAsync.cs
+	modified:   src/Checkout/ShipmentValidatorAsync.cs
+	modified:   src/Checkout/ShipmentValidatorAsync.cs
+	modified:   src/Checkout/RefundValidatorLegacy.cs
+	modified:   src/Checkout/LedgerMapperV2.cs
+	modified:   src/Checkout/CustomerDtoLegacy.cs
+	modified:   src/Checkout/PaymentValidatorLegacy.cs
+	modified:   src/Checkout/VoucherValidatorLegacy.cs
+	modified:   src/Checkout/BasketMapperV2.cs
+	modified:   src/Checkout/CustomerDtoV2.cs
+	modified:   src/Checkout/BasketHandlerLegacy.cs
+	modified:   src/Checkout/PaymentMapperV2.cs
+	modified:   src/Checkout/CouponHandlerV2.cs
+	modified:   src/Checkout/CouponValidatorLegacy.cs
+	modified:   src/Checkout/CustomerServiceAsync.cs
+	modified:   src/Checkout/PaymentServiceAsync.cs
+	modified:   src/Checkout/AddressHandler.cs
+	modified:   src/Checkout/ShipmentDtoV2.cs
+	modified:   src/Checkout/BasketMapperLegacy.cs
+	modified:   src/Checkout/InvoiceValidatorAsync.cs
+	modified:   src/Checkout/TaxHandlerLegacy.cs
+	modified:   src/Checkout/InvoiceValidatorAsync.cs
+	modified:   src/Checkout/VoucherMapper.cs
+	modified:   src/Checkout/RefundValidatorV2.cs
+	modified:   src/Checkout/CouponDtoAsync.cs
+	modified:   src/Checkout/PaymentValidatorAsync.cs
+	modified:   src/Checkout/BasketValidatorLegacy.cs
+	modified:   src/Checkout/CustomerMapperLegacy.cs
+	modified:   src/Checkout/LedgerDtoV2.cs
+	modified:   src/Checkout/CouponValidator.cs
+	modified:   src/Checkout/TaxHandler.cs
+	modified:   src/Checkout/PaymentValidatorLegacy.cs
+	modified:   src/Checkout/BasketDtoV2.cs
+	modified:   src/Checkout/TaxMapperV2.cs
+	modified:   src/Checkout/PriceHandlerAsync.cs
+	modified:   src/Checkout/TaxValidatorLegacy.cs
+	modified:   src/Checkout/RefundValidatorAsync.cs
+	modified:   src/Checkout/ShipmentDtoLegacy.cs
+	modified:   src/Checkout/InvoiceHandlerV2.cs
+	modified:   src/Checkout/PriceValidatorLegacy.cs
+	modified:   src/Checkout/CouponDto.cs
+	modified:   src/Checkout/CouponValidatorAsync.cs
+	modified:   src/Checkout/TaxServiceLegacy.cs
+	modified:   src/Checkout/InvoiceValidatorAsync.cs
+	modified:   src/Checkout/LedgerHandlerV2.cs
+	modified:   src/Checkout/PriceValidatorV2.cs
+	modified:   src/Checkout/InvoiceValidatorLegacy.cs
+	modified:   src/Checkout/CustomerMapperV2.cs
+	modified:   src/Checkout/RefundMapperLegacy.cs
+	modified:   src/Checkout/ShipmentDtoV2.cs
+	modified:   src/Checkout/LedgerMapper.cs
+	modified:   src/Checkout/LedgerDtoAsync.cs
+	modified:   src/Checkout/CouponHandlerAsync.cs
+	modified:   src/Checkout/PriceHandlerLegacy.cs
+	modified:   src/Checkout/RefundServiceAsync.cs
+	modified:   src/Checkout/RefundMapperV2.cs
+	modified:   src/Checkout/BasketHandlerAsync.cs
+	modified:   src/Checkout/CouponMapperV2.cs
+	modified:   src/Checkout/AddressServiceAsync.cs
+	modified:   src/Checkout/CustomerServiceLegacy.cs
+	modified:   src/Checkout/AddressHandlerV2.cs
+	modified:   src/Checkout/PaymentMapperAsync.cs
+	modified:   src/Checkout/CustomerHandlerLegacy.cs
+	modified:   src/Checkout/TaxMapperLegacy.cs
+	modified:   src/Checkout/AddressHandlerLegacy.cs
+	modified:   src/Checkout/BasketDtoLegacy.cs
+	modified:   src/Checkout/BasketMapperAsync.cs
+	modified:   src/Checkout/ShipmentHandlerV2.cs
+	modified:   src/Checkout/TaxServiceAsync.cs
+	modified:   src/Checkout/VoucherMapperV2.cs
+	modified:   src/Checkout/PaymentValidatorV2.cs
+	modified:   src/Checkout/CustomerHandlerV2.cs
+	modified:   src/Checkout/RefundDtoAsync.cs
+	modified:   src/Checkout/CustomerServiceV2.cs
+	modified:   src/Checkout/RefundValidatorAsync.cs
+	modified:   src/Checkout/TaxValidatorAsync.cs
+	modified:   src/Checkout/AddressDtoV2.cs
+	modified:   src/Checkout/BasketValidatorAsync.cs
+	modified:   src/Checkout/CustomerServiceAsync.cs
+	modified:   src/Checkout/CustomerDtoAsync.cs
+	modified:   src/Checkout/RefundServiceLegacy.cs
+	modified:   src/Checkout/TaxHandler.cs
+	modified:   src/Checkout/RefundMapperV2.cs
+	modified:   src/Checkout/CouponDtoAsync.cs
+	modified:   src/Checkout/AddressValidatorV2.cs
+	modified:   src/Checkout/InvoiceHandlerV2.cs
+	modified:   src/Checkout/PriceMapperAsync.cs
+	modified:   src/Checkout/RefundServiceAsync.cs
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   src/Checkout/PaymentService.cs
+	both modified:   src/Checkout/Tests/PaymentServiceTests.cs
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	docs/adr/0000-tax-spike.md
+	docs/adr/0001-customer-decision.md
+	docs/adr/0002-address-notes.md
+	docs/adr/0003-payment-decision.md
+	docs/adr/0004-customer-notes.md
+	docs/adr/0005-voucher-spike.md
+	docs/adr/0006-coupon-decision.md
+	docs/adr/0007-refund-spike.md
+	docs/adr/0008-coupon-notes.md
+	docs/adr/0009-voucher-spike.md
+	docs/adr/0010-customer-notes.md
+	docs/adr/0011-refund-spike.md
+	docs/adr/0012-price-spike.md
+	docs/adr/0013-invoice-notes.md
+	docs/adr/0014-address-notes.md
+	docs/adr/0015-invoice-decision.md
+	docs/adr/0016-invoice-spike.md
+	docs/adr/0017-invoice-spike.md
+	docs/adr/0018-price-spike.md
+	docs/adr/0019-price-spike.md
+	docs/adr/0020-customer-notes.md
+	docs/adr/0021-shipment-notes.md
+	docs/adr/0022-address-notes.md
+	docs/adr/0023-customer-notes.md
+	docs/adr/0024-address-decision.md
+	docs/adr/0025-tax-decision.md
+	docs/adr/0026-address-notes.md
+	docs/adr/0027-customer-spike.md
+	docs/adr/0028-payment-notes.md
+	docs/adr/0029-invoice-decision.md
+	docs/adr/0030-basket-decision.md
+	docs/adr/0031-address-spike.md
+	docs/adr/0032-basket-spike.md
+	docs/adr/0033-voucher-decision.md
+	docs/adr/0034-tax-spike.md
+	docs/adr/0035-ledger-spike.md
+	docs/adr/0036-voucher-notes.md
+	docs/adr/0037-invoice-spike.md
+	docs/adr/0038-refund-spike.md
+	docs/adr/0039-basket-notes.md
+	docs/adr/0040-refund-notes.md
+	docs/adr/0041-payment-notes.md
+	docs/adr/0042-refund-decision.md
+	docs/adr/0043-ledger-spike.md
+	docs/adr/0044-voucher-decision.md
+	docs/adr/0045-tax-decision.md
+	docs/adr/0046-voucher-notes.md
+	docs/adr/0047-invoice-spike.md
+	docs/adr/0048-invoice-decision.md
+	docs/adr/0049-refund-decision.md
+	docs/adr/0050-voucher-notes.md
+	docs/adr/0051-payment-decision.md
+	docs/adr/0052-payment-spike.md
+	docs/adr/0053-payment-decision.md
+	docs/adr/0054-ledger-spike.md
+	docs/adr/0055-basket-decision.md
+	docs/adr/0056-voucher-notes.md
+	docs/adr/0057-tax-notes.md
+	docs/adr/0058-tax-decision.md
+	docs/adr/0059-shipment-notes.md

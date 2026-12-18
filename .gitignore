@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Spike: logs and intermediate results can contain content from own transcripts and projects
+spike/logs/
+spike/**/index_tmp/
+spike/**/labels_tmp/
+spike/**/out/
+spike/work/src/

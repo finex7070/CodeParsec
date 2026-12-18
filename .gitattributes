@@ -1,0 +1,4 @@
+# LF everywhere: the scripts in plugin/bin run in Bash and do not tolerate CRLF.
+* text=auto eol=lf
+# Shortening fixtures named *crlf* test Windows line ends and must keep their CRLF.
+tests/fixtures/shortening/*crlf* -text

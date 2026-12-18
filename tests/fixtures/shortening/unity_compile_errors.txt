@@ -1,0 +1,328 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '2022.3/staging' branch; Version is '2022.3.41f1 (0f988161febf) revision 1024392'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'en' Physical Memory: 32691 MB
+COMMAND LINE ARGUMENTS:
+-batchmode
+-quit
+-projectPath
+C:/work/Spaceport
+-logFile
+-
+Refreshing native plugins compatible for Editor in 14.71 ms, found 6 plugins.
+[8] Loading assembly Library/ScriptAssemblies/Unity.Package000.dll
+Refreshing native plugins compatible for Editor in 14.90 ms, found 6 plugins.
+Refreshing native plugins compatible for Editor in 12.96 ms, found 6 plugins.
+Refreshing native plugins compatible for Editor in 14.97 ms, found 8 plugins.
+[9] Loading assembly Library/ScriptAssemblies/Unity.Package003.dll
+Refreshing native plugins compatible for Editor in 4.87 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 1.17 ms, found 8 plugins.
+Refreshing native plugins compatible for Editor in 12.75 ms, found 9 plugins.
+[5] Loading assembly Library/ScriptAssemblies/Unity.Package006.dll
+Refreshing native plugins compatible for Editor in 15.38 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 40.61 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 22.17 ms, found 7 plugins.
+[1] Loading assembly Library/ScriptAssemblies/Unity.Package009.dll
+Refreshing native plugins compatible for Editor in 1.23 ms, found 8 plugins.
+Refreshing native plugins compatible for Editor in 7.20 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 40.88 ms, found 7 plugins.
+[1] Loading assembly Library/ScriptAssemblies/Unity.Package012.dll
+Refreshing native plugins compatible for Editor in 40.45 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 29.34 ms, found 8 plugins.
+Refreshing native plugins compatible for Editor in 27.94 ms, found 9 plugins.
+[8] Loading assembly Library/ScriptAssemblies/Unity.Package015.dll
+Refreshing native plugins compatible for Editor in 12.45 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 26.82 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 5.37 ms, found 5 plugins.
+[6] Loading assembly Library/ScriptAssemblies/Unity.Package018.dll
+Refreshing native plugins compatible for Editor in 23.34 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 17.16 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 14.81 ms, found 6 plugins.
+[9] Loading assembly Library/ScriptAssemblies/Unity.Package021.dll
+Refreshing native plugins compatible for Editor in 32.49 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 23.14 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 8.41 ms, found 3 plugins.
+[9] Loading assembly Library/ScriptAssemblies/Unity.Package024.dll
+Refreshing native plugins compatible for Editor in 24.76 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 5.43 ms, found 8 plugins.
+Refreshing native plugins compatible for Editor in 10.71 ms, found 2 plugins.
+[6] Loading assembly Library/ScriptAssemblies/Unity.Package027.dll
+Refreshing native plugins compatible for Editor in 14.86 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 20.58 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 9.94 ms, found 8 plugins.
+[7] Loading assembly Library/ScriptAssemblies/Unity.Package030.dll
+Refreshing native plugins compatible for Editor in 25.69 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 4.12 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 5.20 ms, found 6 plugins.
+[4] Loading assembly Library/ScriptAssemblies/Unity.Package033.dll
+Refreshing native plugins compatible for Editor in 13.34 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 17.78 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 12.70 ms, found 9 plugins.
+[9] Loading assembly Library/ScriptAssemblies/Unity.Package036.dll
+Refreshing native plugins compatible for Editor in 8.33 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 31.59 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 37.98 ms, found 3 plugins.
+[9] Loading assembly Library/ScriptAssemblies/Unity.Package039.dll
+Refreshing native plugins compatible for Editor in 36.22 ms, found 6 plugins.
+Refreshing native plugins compatible for Editor in 19.58 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 22.62 ms, found 8 plugins.
+[9] Loading assembly Library/ScriptAssemblies/Unity.Package042.dll
+Refreshing native plugins compatible for Editor in 29.82 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 40.20 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 2.56 ms, found 7 plugins.
+[2] Loading assembly Library/ScriptAssemblies/Unity.Package045.dll
+Refreshing native plugins compatible for Editor in 29.36 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 10.18 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 10.77 ms, found 4 plugins.
+[6] Loading assembly Library/ScriptAssemblies/Unity.Package048.dll
+Refreshing native plugins compatible for Editor in 11.79 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 18.22 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 8.64 ms, found 8 plugins.
+[6] Loading assembly Library/ScriptAssemblies/Unity.Package051.dll
+Refreshing native plugins compatible for Editor in 4.38 ms, found 8 plugins.
+Refreshing native plugins compatible for Editor in 36.45 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 16.92 ms, found 3 plugins.
+[5] Loading assembly Library/ScriptAssemblies/Unity.Package054.dll
+Refreshing native plugins compatible for Editor in 32.14 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 33.97 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 39.17 ms, found 8 plugins.
+[7] Loading assembly Library/ScriptAssemblies/Unity.Package057.dll
+Refreshing native plugins compatible for Editor in 6.69 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 11.90 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 9.76 ms, found 1 plugins.
+[5] Loading assembly Library/ScriptAssemblies/Unity.Package060.dll
+Refreshing native plugins compatible for Editor in 19.14 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 3.32 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 8.28 ms, found 6 plugins.
+[8] Loading assembly Library/ScriptAssemblies/Unity.Package063.dll
+Refreshing native plugins compatible for Editor in 1.77 ms, found 6 plugins.
+Refreshing native plugins compatible for Editor in 5.53 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 9.15 ms, found 6 plugins.
+[5] Loading assembly Library/ScriptAssemblies/Unity.Package066.dll
+Refreshing native plugins compatible for Editor in 19.22 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 21.70 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 21.18 ms, found 6 plugins.
+[5] Loading assembly Library/ScriptAssemblies/Unity.Package069.dll
+Refreshing native plugins compatible for Editor in 11.59 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 40.88 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 36.93 ms, found 6 plugins.
+[3] Loading assembly Library/ScriptAssemblies/Unity.Package072.dll
+Refreshing native plugins compatible for Editor in 4.39 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 31.57 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 14.50 ms, found 4 plugins.
+[2] Loading assembly Library/ScriptAssemblies/Unity.Package075.dll
+Refreshing native plugins compatible for Editor in 9.94 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 35.41 ms, found 8 plugins.
+Refreshing native plugins compatible for Editor in 34.65 ms, found 2 plugins.
+[4] Loading assembly Library/ScriptAssemblies/Unity.Package078.dll
+Refreshing native plugins compatible for Editor in 8.73 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 20.66 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 4.56 ms, found 8 plugins.
+[7] Loading assembly Library/ScriptAssemblies/Unity.Package081.dll
+Refreshing native plugins compatible for Editor in 12.36 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 2.48 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 9.43 ms, found 7 plugins.
+[4] Loading assembly Library/ScriptAssemblies/Unity.Package084.dll
+Refreshing native plugins compatible for Editor in 14.15 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 16.17 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 19.67 ms, found 6 plugins.
+[6] Loading assembly Library/ScriptAssemblies/Unity.Package087.dll
+Refreshing native plugins compatible for Editor in 19.58 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 29.97 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 4.12 ms, found 5 plugins.
+[3] Loading assembly Library/ScriptAssemblies/Unity.Package090.dll
+Refreshing native plugins compatible for Editor in 17.21 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 20.65 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 39.76 ms, found 8 plugins.
+[2] Loading assembly Library/ScriptAssemblies/Unity.Package093.dll
+Refreshing native plugins compatible for Editor in 4.33 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 31.73 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 18.97 ms, found 8 plugins.
+[8] Loading assembly Library/ScriptAssemblies/Unity.Package096.dll
+Refreshing native plugins compatible for Editor in 40.52 ms, found 6 plugins.
+Refreshing native plugins compatible for Editor in 17.66 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 9.76 ms, found 2 plugins.
+[2] Loading assembly Library/ScriptAssemblies/Unity.Package099.dll
+Refreshing native plugins compatible for Editor in 17.17 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 27.75 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 40.19 ms, found 5 plugins.
+[3] Loading assembly Library/ScriptAssemblies/Unity.Package102.dll
+Refreshing native plugins compatible for Editor in 7.39 ms, found 9 plugins.
+Refreshing native plugins compatible for Editor in 13.25 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 4.24 ms, found 9 plugins.
+[1] Loading assembly Library/ScriptAssemblies/Unity.Package105.dll
+Refreshing native plugins compatible for Editor in 13.35 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 33.25 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 2.87 ms, found 2 plugins.
+[8] Loading assembly Library/ScriptAssemblies/Unity.Package108.dll
+Refreshing native plugins compatible for Editor in 6.71 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 18.59 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 13.49 ms, found 6 plugins.
+[1] Loading assembly Library/ScriptAssemblies/Unity.Package111.dll
+Refreshing native plugins compatible for Editor in 1.47 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 36.96 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 33.37 ms, found 2 plugins.
+[8] Loading assembly Library/ScriptAssemblies/Unity.Package114.dll
+Refreshing native plugins compatible for Editor in 15.85 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 31.92 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 11.85 ms, found 1 plugins.
+[6] Loading assembly Library/ScriptAssemblies/Unity.Package117.dll
+Refreshing native plugins compatible for Editor in 5.16 ms, found 7 plugins.
+Refreshing native plugins compatible for Editor in 3.72 ms, found 3 plugins.
+Starting: C:\Program Files\Unity\Hub\Editor\2022.3.41f1\Editor\Data\Tools\netcorerun\netcorerun.exe "Library/Bee/artifacts/bee_backend.dll"
+[ 512/ 530  3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets/Scripts/Player/PlayerController.cs(42,17): error CS0103: The name 'velocty' does not exist in the current context
+Assets/Scripts/Player/PlayerController.cs(87,9): error CS0029: Cannot implicitly convert type 'float' to 'UnityEngine.Vector3'
+Assets/Scripts/UI/HealthBar.cs(15,30): error CS0246: The type or namespace name 'Slidr' could not be found (are you missing a using directive or an assembly reference?)
+*** Tundra build failed (3.12 seconds), 3 items updated, 530 evaluated
+Asset Pipeline Refresh (id=20b53cbaf): Total: 105.435 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1459e5644): Total: 106.232 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1a689ffa9): Total: 702.215 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=205936173): Total: 487.886 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=13efe5e92): Total: 453.907 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1b703f776): Total: 170.204 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=201b86dfc): Total: 637.985 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1d6d16d8f): Total: 66.646 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=183e786f9): Total: 353.608 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=d63d3e0a): Total: 373.368 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=f1dc569f): Total: 741.750 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=165948b17): Total: 437.604 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=147a32162): Total: 169.476 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=147a20ca4): Total: 898.621 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=f4d9a891): Total: 520.455 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=120e0880e): Total: 29.378 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=215d5e153): Total: 401.201 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1663db699): Total: 515.169 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1b18f1566): Total: 300.388 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=237a3b19d): Total: 616.436 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=24c77e0da): Total: 493.732 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=830568a4): Total: 327.948 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2138de8b7): Total: 873.876 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1e0d0d67d): Total: 86.676 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=3ce4e5f1): Total: 500.496 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a353d4b5): Total: 766.155 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1eeacdb58): Total: 795.822 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=236df37cd): Total: 660.746 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=51f60edd): Total: 442.775 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=b6fca4ff): Total: 718.869 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2055adea2): Total: 785.865 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a1d3b7d9): Total: 694.802 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1bff502ce): Total: 330.941 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a37a180c): Total: 764.721 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=c285c01c): Total: 527.948 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1de25ae59): Total: 598.686 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=83dd2262): Total: 71.809 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2262a5a35): Total: 228.984 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=87d668e8): Total: 626.397 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=214389004): Total: 542.953 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1e0bdf745): Total: 630.538 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1da5f417b): Total: 688.922 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=762fc5b5): Total: 623.956 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=19866c9a7): Total: 541.678 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=10e8686cb): Total: 527.171 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=9ee9e03c): Total: 784.471 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1c10b0758): Total: 369.821 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=c1378ddd): Total: 81.606 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a4d189b7): Total: 611.103 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e51886f0): Total: 891.365 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=20abc2f41): Total: 252.840 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a0e98fa2): Total: 526.258 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=14f4d2c5b): Total: 123.580 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1487c3433): Total: 299.470 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=20da75330): Total: 573.687 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=197e4ff87): Total: 238.391 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=114220849): Total: 719.662 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a26cee60): Total: 195.275 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2044b542f): Total: 353.180 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=22b38b807): Total: 813.867 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1ec80c46e): Total: 302.811 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e4072a14): Total: 332.255 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e08e77e7): Total: 774.289 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a89c9c72): Total: 731.819 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=84a70fe6): Total: 76.644 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=112f43928): Total: 781.821 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=ac012025): Total: 421.299 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=23238abac): Total: 197.232 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1e8478029): Total: 385.999 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=103c9d80c): Total: 233.877 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1994058fa): Total: 236.596 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=136729f14): Total: 565.517 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1317118f8): Total: 652.354 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=22041ce88): Total: 310.603 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=8035543e): Total: 29.988 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=6f442f80): Total: 568.489 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1f8c5dc7f): Total: 245.144 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=116b056b5): Total: 484.531 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=23d764bc4): Total: 679.133 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=4ee174b6): Total: 875.727 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=122c66142): Total: 852.604 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=c98c18ca): Total: 478.337 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=15e6ee8f9): Total: 753.891 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1970977ea): Total: 760.896 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=11c88942e): Total: 374.823 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=4d13ed97): Total: 341.109 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=19f5997ae): Total: 388.719 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=23f89a370): Total: 689.573 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=93d6f53e): Total: 869.816 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2477ccb4c): Total: 625.307 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=20fc42d61): Total: 883.570 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1f0d948b8): Total: 813.757 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=17b55b10f): Total: 339.788 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1002a14c6): Total: 395.244 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=16160e9af): Total: 732.616 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=22c153151): Total: 636.847 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=42e43a15): Total: 383.373 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=d550d8e6): Total: 495.491 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e266a47c): Total: 563.707 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=ec5539ac): Total: 508.664 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1a53e8dd1): Total: 226.531 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=4b4d9b52): Total: 332.853 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=106d7ee58): Total: 130.634 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=251396ea0): Total: 694.708 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=18673f26b): Total: 315.618 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=ff8d0050): Total: 612.331 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=228eb9e99): Total: 547.658 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=19540c2a5): Total: 561.567 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1b12b1a41): Total: 344.318 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=189b8c104): Total: 153.475 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=19dba99a0): Total: 189.940 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=b9ccc051): Total: 629.355 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=44c2b99d): Total: 120.224 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=239caa66d): Total: 847.348 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=823af1b9): Total: 472.102 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e77fd414): Total: 644.483 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=4a14a929): Total: 524.546 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=938714f6): Total: 305.837 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=24e1ceea2): Total: 474.351 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a3dfd36c): Total: 831.701 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=8040f936): Total: 673.388 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=14bbfea16): Total: 465.930 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=155e38185): Total: 691.888 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=19861cfbc): Total: 148.707 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=dad692a5): Total: 478.573 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=18f21bf47): Total: 415.803 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=15ab779f9): Total: 161.960 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=3d2d0717): Total: 850.585 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=23c1c8daf): Total: 698.265 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=143e5c29c): Total: 627.878 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=16742910a): Total: 532.918 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1fb930d36): Total: 471.149 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=14bf79b93): Total: 305.939 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a9357efc): Total: 282.635 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=b8f0aded): Total: 288.915 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=48ba6e07): Total: 664.677 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e0d75aec): Total: 786.843 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=772d4a91): Total: 109.797 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1e4c508f8): Total: 293.452 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1f15e4303): Total: 479.520 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=194f49990): Total: 884.848 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=148d5ccd0): Total: 87.610 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1d870d733): Total: 187.534 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=112dee48b): Total: 94.903 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=5b4d911d): Total: 654.202 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=1976d6a77): Total: 377.507 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=12d9fbb35): Total: 30.211 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a7ad41e9): Total: 392.959 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=e80ceaf3): Total: 719.921 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=d2fd090f): Total: 865.350 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Scripts have compiler errors.
+Exiting without the bug reporter. Application will terminate with return code 1

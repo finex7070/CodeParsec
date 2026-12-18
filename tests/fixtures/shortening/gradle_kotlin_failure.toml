@@ -1,0 +1,11 @@
+description = "Gradle: 126 task lines, then two Kotlin compile errors and the failure block"
+tool = "Bash"
+command = "./gradlew assembleDebug"
+must_keep = [
+  "MainActivity.kt:42:13 Unresolved reference: cartViewModl",
+  "CartScreen.kt:88:5 Type mismatch: inferred type is String but Int was expected",
+  "> Task :app:compileDebugKotlin FAILED",
+  "Execution failed for task ':app:compileDebugKotlin'.",
+  "BUILD FAILED in 38s",
+]
+max_ratio = 0.75

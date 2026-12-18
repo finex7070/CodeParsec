@@ -1,0 +1,10 @@
+description = "npm run build: tsc errors, 24 of one kind (TS2307) and two singles"
+tool = "Bash"
+command = "npm run build"
+must_keep = [
+  "src/features/cart/CartSummary.tsx(42,7): error TS2322: Type 'string' is not assignable to type 'number'.",
+  "src/api/client.ts(118,21): error TS2345",
+  "TS2307",
+  "Found 26 errors in 25 files.",
+  "npm ERR! code 2",
+]

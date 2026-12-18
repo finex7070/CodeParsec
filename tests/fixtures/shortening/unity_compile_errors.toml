@@ -1,0 +1,12 @@
+description = "Unity batchmode log: three CS compile errors between plugin refresh noise"
+tool = "PowerShell"
+command = "& $unity -batchmode -quit -projectPath C:/work/Spaceport -logFile -"
+must_keep = [
+  "Assets/Scripts/Player/PlayerController.cs(42,17): error CS0103: The name 'velocty' does not exist in the current context",
+  "Assets/Scripts/Player/PlayerController.cs(87,9): error CS0029",
+  "Assets/Scripts/UI/HealthBar.cs(15,30): error CS0246",
+  "Tundra build failed",
+  "Scripts have compiler errors.",
+  "return code 1",
+]
+max_ratio = 0.4

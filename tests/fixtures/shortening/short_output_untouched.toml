@@ -1,0 +1,5 @@
+description = "Short output below the size threshold stays exactly as it is"
+tool = "Bash"
+command = "npx tsc --noEmit"
+shortened = false
+must_keep = ["src/app.ts(3,1): error TS1005: ';' expected."]

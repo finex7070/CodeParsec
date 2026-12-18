@@ -1,0 +1,10 @@
+description = "git diff: one real source change next to a 800-line lockfile churn"
+tool = "Bash"
+command = "git diff"
+must_keep = [
+  "src/pricing/discount.ts",
+  "+  return Math.round((total - total * rate) * 100) / 100;",
+  "-  return total - total * rate;",
+  "package-lock.json",
+]
+max_ratio = 0.3

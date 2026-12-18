@@ -1,0 +1,16 @@
+description = "pytest -v: 298 PASSED lines and two failures with assertion diffs"
+tool = "Bash"
+command = "python -m pytest -v"
+must_keep = [
+  "tests/test_cart.py::test_discount_applies_to_gross FAILED",
+  "tests/test_users.py::test_profile_roundtrip FAILED",
+  "E       assert 100 == 90",
+  "tests/test_cart.py:78: AssertionError",
+  "E         {'langs': ['de']} != {'langs': ['de', 'en']}",
+  "E         -         'en',",
+  "tests/test_users.py:204: AssertionError",
+  "FAILED tests/test_cart.py::test_discount_applies_to_gross - assert 100 == 90",
+  "2 failed, 298 passed in 4.81s",
+]
+must_not_keep = ["test_case_150 PASSED"]
+max_ratio = 0.35
